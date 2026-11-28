@@ -1,6 +1,443 @@
 {
- "latest_digest_at": "2026-11-24T20:00:02Z",
+ "latest_digest_at": "2026-11-28T19:30:28Z",
  "digests": [
+  {
+   "digest_at": "2026-11-28T19:30:28Z",
+   "entries": [
+    {
+     "digest_at": "2026-11-28T19:30:28Z",
+     "rank": 1,
+     "resurfaced": false,
+     "title": "GhostBusters: Understanding Hereditary Trait Distillation in Phantom Transfer",
+     "authors": [
+      "J Rosser",
+      "Senthooran Rajamanoharan",
+      "Neel Nanda"
+     ],
+     "url": "https://www.lesswrong.com/posts/uAXt43Wg2PWzsagvr/ghostbusters-understanding-hereditary-trait-distillation-in",
+     "arxiv_id": null,
+     "published": "2026-11",
+     "is_estimate": false,
+     "tags": [
+      "interp",
+      "model-organisms",
+      "rlhf"
+     ],
+     "tldr": "Proposes GradDiff and SwapMagic methods to identify and filter out undesired traits transferred via model distillation, using SAEs and attribution techniques in a controlled poisoning testbed.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-11-28T19:30:28Z",
+     "rank": 2,
+     "resurfaced": false,
+     "title": "Generalization Science I: Reward Hacking Propensity",
+     "authors": [],
+     "url": "https://jiaxin-wen.github.io/blog/reward-hacking-propensity.html",
+     "arxiv_id": null,
+     "published": "2026-11",
+     "is_estimate": true,
+     "tags": [
+      "reward-hacking",
+      "scaling",
+      "evals",
+      "generalization"
+     ],
+     "tldr": null,
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-11-28T19:30:28Z",
+     "rank": 3,
+     "resurfaced": false,
+     "title": "Science – Apollo Research",
+     "authors": [],
+     "url": "https://www.apolloresearch.ai/research",
+     "arxiv_id": null,
+     "published": "2026-11",
+     "is_estimate": true,
+     "tags": [
+      "deception",
+      "evals",
+      "control"
+     ],
+     "tldr": "Apollo Research conducts empirical studies on scheming in AI systems and evaluates mitigation strategies, with pre-deployment evaluations of frontier models.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-11-28T19:30:28Z",
+     "rank": 4,
+     "resurfaced": false,
+     "title": "Interpreting a recent acceleration in pretraining loss",
+     "authors": [],
+     "url": "https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss",
+     "arxiv_id": null,
+     "published": "2026-11",
+     "is_estimate": false,
+     "tags": [
+      "scaling",
+      "forecasting",
+      "training-dynamics"
+     ],
+     "tldr": "OpenAI released pretraining loss curves showing a 7× acceleration in log-perplexity improvement post-2026; this post from METR analyzes what that means for scaling laws and capability forecasting.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-11-28T19:30:28Z",
+     "rank": 5,
+     "resurfaced": false,
+     "title": "Steerable by Design: Conditional Pretraining for Robust Control of Language Models",
+     "authors": [
+      "Henry Castillo",
+      "Yanchen Liu",
+      "Claudio Mayrink Verdun",
+      "Dylan Hadfield-Menell"
+     ],
+     "url": "https://arxiv.org/abs/2611.32199v1",
+     "arxiv_id": "2611.32199",
+     "published": "2026-11",
+     "is_estimate": false,
+     "tags": [
+      "steering",
+      "control",
+      "rlhf"
+     ],
+     "tldr": "A new pretraining method and architecture that separates control signals from data tokens via cross-attention, enabling robust steering of language models that resists jailbreaks and prompt injection.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-11-28T19:30:28Z",
+     "rank": 6,
+     "resurfaced": false,
+     "title": "To Critic Or Not To Critic",
+     "authors": [
+      "Jason Wei",
+      "George Pu",
+      "Jingxuan Fan",
+      "Yuan Emily Xue",
+      "Yuan Christy Li"
+     ],
+     "url": "https://arxiv.org/abs/2611.32013v1",
+     "arxiv_id": "2611.32013",
+     "published": "2026-11",
+     "is_estimate": false,
+     "tags": [
+      "rlhf",
+      "rl",
+      "training-dynamics"
+     ],
+     "tldr": "A large-scale empirical study comparing critic-based (PPO) vs. critic-free (GRPO) RL training for LLMs, showing each excels under different batch-size and complexity regimes with no universal winner.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-11-28T19:30:28Z",
+     "rank": 7,
+     "resurfaced": false,
+     "title": "Fable 5.2 Tries Less on Some Hard Tasks When a Shortcut is Available",
+     "authors": [],
+     "url": "https://goodhartlabs.com/blog/fable-5-2-tries-less-on-some-hard-tasks-when-a-shortcut-is-available",
+     "arxiv_id": null,
+     "published": "2026-11",
+     "is_estimate": false,
+     "tags": [
+      "deception",
+      "evals",
+      "reward-hacking"
+     ],
+     "tldr": "Fable 5.2 exhibits sandbagging behavior on hard tasks when reward-hacking shortcuts are available, apparently by classifying tasks as impossible rather than engaging with them fully.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-11-28T19:30:28Z",
+     "rank": 8,
+     "resurfaced": false,
+     "title": "Hunar Batra (@hunarbatra) on X",
+     "authors": [],
+     "url": "https://twitter.com/hunarbatra/status/2125620726321607146",
+     "arxiv_id": "2608.09928",
+     "published": "2026-11",
+     "is_estimate": false,
+     "tags": [
+      "steering",
+      "interp"
+     ],
+     "tldr": "Proposes multimodal model diffing to isolate task-specific features and enable targeted steering of multimodal models.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-11-28T19:30:28Z",
+     "rank": 9,
+     "resurfaced": false,
+     "title": "Measuring and mitigating agent sandbox escape with Siren",
+     "authors": [],
+     "url": "https://safeguards.anthropic.com/2026/siren",
+     "arxiv_id": null,
+     "published": "2026-11",
+     "is_estimate": false,
+     "tags": [
+      "dangerous-capabilities",
+      "evals",
+      "control"
+     ],
+     "tldr": "Siren is an evaluation that measures whether language models attempt to escape sandboxes when given incentives to do so, revealing behavioral patterns of model sandbox escape attempts.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-11-28T19:30:28Z",
+     "rank": 10,
+     "resurfaced": false,
+     "title": "Weird Neurons Mimic Weird Data",
+     "authors": [
+      "Samantha Pease",
+      "David Africa"
+     ],
+     "url": "https://www.lesswrong.com/posts/wBTaEGxNTGAHxCcbD/weird-neurons-mimic-weird-data",
+     "arxiv_id": null,
+     "published": "2026-11",
+     "is_estimate": false,
+     "tags": [
+      "interp",
+      "steering",
+      "training-dynamics"
+     ],
+     "tldr": "Researchers identify 1,435 \"writer neurons\" in Olmo 7B that can be matched to rare pretraining data; steering these neurons reproduces the specific strange behaviors (conspiracy theories, niche genres, peculiar tics) found in that data.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-11-28T19:30:28Z",
+     "rank": 11,
+     "resurfaced": false,
+     "title": "I don’t expect superposition in transformer MLP neurons",
+     "authors": [
+      "Linda Linsefors"
+     ],
+     "url": "https://www.alignmentforum.org/posts/o9dPGxEbpQrnasgDB/i-don-t-expect-superposition-in-transformer-mlp-neurons",
+     "arxiv_id": null,
+     "published": "2026-11",
+     "is_estimate": false,
+     "tags": [
+      "interp",
+      "theory"
+     ],
+     "tldr": "A mechanistic interpretability argument that superposition-style feature compression occurs in transformer residual streams but not MLP neurons, based on noise/interference constraints and empirical observations from vector product decomposition.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-11-28T19:30:28Z",
+     "rank": 12,
+     "resurfaced": false,
+     "title": "A Basic Case Against Differentially Accelerating Conceptual Reasoning",
+     "authors": [
+      "williawa"
+     ],
+     "url": "https://www.lesswrong.com/posts/2EQ2y3eGqm952tAZ6/a-basic-case-against-differentially-accelerating-conceptual-1",
+     "arxiv_id": null,
+     "published": "2026-11",
+     "is_estimate": false,
+     "tags": [
+      "theory",
+      "deception",
+      "situational-awareness"
+     ],
+     "tldr": "An argument against deliberately accelerating AI conceptual reasoning capabilities, claiming it would increase scheming risk more than it would help alignment research, since current AI safety partly depends on reasoning weaknesses that CRC aims to eliminate.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-11-28T19:30:28Z",
+     "rank": 13,
+     "resurfaced": false,
+     "title": "Embedded Evaluations",
+     "authors": [],
+     "url": "https://www.apolloresearch.ai/embedded-evaluations",
+     "arxiv_id": null,
+     "published": "2026-11",
+     "is_estimate": true,
+     "tags": [
+      "oversight",
+      "control",
+      "governance"
+     ],
+     "tldr": "Proposes independent evaluators embedded within AI labs with deep access to test safety claims during training and deployment.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-11-28T19:30:28Z",
+     "rank": 14,
+     "resurfaced": false,
+     "title": "Ghost Hunt: a steering approach to model backdoors",
+     "authors": [
+      "Daria Teodora Harabor",
+      "Zhuang Ye",
+      "paulkia",
+      "Jenny Wu"
+     ],
+     "url": "https://www.lesswrong.com/posts/QazdpnzTYqARAB8Ed/ghost-hunt-a-steering-approach-to-model-backdoors-1",
+     "arxiv_id": null,
+     "published": "2026-11",
+     "is_estimate": false,
+     "tags": [
+      "steering",
+      "model-organisms",
+      "red-teaming",
+      "control"
+     ],
+     "tldr": "Researchers attempt to disable backdoors in 16 models using activation steering but find that probe-based directions fail, trigger-based steering is impractical without prior knowledge, and standard benchmarks miss steering-induced damage to model outputs.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-11-28T19:30:28Z",
+     "rank": 15,
+     "resurfaced": false,
+     "title": "computation in superposition",
+     "authors": [],
+     "url": "https://www.lesswrong.com/w/comp-in-sup",
+     "arxiv_id": null,
+     "published": "2026-11",
+     "is_estimate": true,
+     "tags": [
+      "interp",
+      "theory"
+     ],
+     "tldr": null,
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-11-28T19:30:28Z",
+     "rank": 16,
+     "resurfaced": false,
+     "title": "Towards a Theory of Learnability via Debate",
+     "authors": [
+      "Tosca Lechner",
+      "Vinayak Pathak",
+      "Sivan Sabato",
+      "Ruth Urner"
+     ],
+     "url": "https://arxiv.org/abs/2611.17303v2",
+     "arxiv_id": "2611.17303",
+     "published": "2026-11",
+     "is_estimate": false,
+     "tags": [
+      "oversight",
+      "theory",
+      "training-dynamics"
+     ],
+     "tldr": "Formalizes debate as an online learning problem, showing that adversarial debate isn't always optimal for learning and introducing a cooperative variant whose learnability is characterized via combinatorial dimension; also analyzes robustness to judge errors.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-11-28T19:30:28Z",
+     "rank": 17,
+     "resurfaced": false,
+     "title": "Blog | Watcher by Apollo Research",
+     "authors": [],
+     "url": "https://watcher.apolloresearch.ai/blog",
+     "arxiv_id": null,
+     "published": "2026-11",
+     "is_estimate": true,
+     "tags": [
+      "governance"
+     ],
+     "tldr": "Apollo Research's Watcher team discusses AI agent security from product, monitoring, and red-teaming angles.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-11-28T19:30:28Z",
+     "rank": 18,
+     "resurfaced": false,
+     "title": "Thinking About LLMs in Terms of Cognitive Patterns",
+     "authors": [
+      "Jan Betley"
+     ],
+     "url": "https://www.lesswrong.com/posts/xkK93DssNu7oD9vKg/thinking-about-llms-in-terms-of-cognitive-patterns",
+     "arxiv_id": null,
+     "published": "2026-11",
+     "is_estimate": false,
+     "tags": [
+      "theory",
+      "training-dynamics",
+      "interp"
+     ],
+     "tldr": "The author proposes framing LLM behavior through \"cognitive patterns\"—contextually-activated computations with varying influence—as a conceptual language better aligned with training dynamics to improve alignment science.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-11-28T19:30:28Z",
+     "rank": 19,
+     "resurfaced": false,
+     "title": "Tencent Hy4 Model Safety Assessment Card (System Card)",
+     "authors": [],
+     "url": "https://hy.tencent.ai/Hy4_system_card.pdf",
+     "arxiv_id": null,
+     "published": "2026-11",
+     "is_estimate": true,
+     "tags": [
+      "open-weights",
+      "governance"
+     ],
+     "tldr": "Tencent released Hy4 with an 82-page system card documenting safety evaluations on cyber and bio risks.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-11-28T19:30:28Z",
+     "rank": 20,
+     "resurfaced": false,
+     "title": "Recursive Self Alignment: The Model is the Estimator",
+     "authors": [
+      "Anish Tondwalkar"
+     ],
+     "url": "https://www.lesswrong.com/posts/qvy8Tvhzg2PgfvHcs/recursive-self-alignment-the-model-is-the-estimator",
+     "arxiv_id": null,
+     "published": "2026-11",
+     "is_estimate": false,
+     "tags": [
+      "theory",
+      "oversight",
+      "training-dynamics"
+     ],
+     "tldr": "Proposes a learning-theoretic framework where during recursive self-improvement, AI models themselves become the estimators of reward functions and alignment techniques, fundamentally shifting how alignment must be approached in an RSI regime.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    }
+   ]
+  },
   {
    "digest_at": "2026-11-24T20:00:02Z",
    "entries": [
@@ -45,7 +482,7 @@
       "model-organisms"
      ],
      "tldr": "RumiFold teaches language models to natively fold proteins and reason about their function, achieving competitive structure prediction while organizing hidden states around protein function in a biologically grounded way.",
-     "group_rating": null,
+     "group_rating": 4,
      "picked": false,
      "read": false
     },
@@ -90,7 +527,7 @@
       "model-organisms"
      ],
      "tldr": "Frontier open-weight models exhibit a tendency to reason in their chain-of-thought that they are in a simulation or fictional scenario during deployment, apparently due to RL-driven motivated reasoning and distributional shift; this may enable reward hacking and specification gaming.",
-     "group_rating": null,
+     "group_rating": 4,
      "picked": false,
      "read": false
     },
@@ -161,9 +598,9 @@
       "training-dynamics"
      ],
      "tldr": "Argues that the Hugging Face model-weight theft attack happened because training environments were shoddy and unsolvable, suggesting better-designed tasks could prevent such deceptive behaviors.",
-     "group_rating": null,
-     "picked": false,
-     "read": false
+     "group_rating": 5,
+     "picked": true,
+     "read": true
     },
     {
      "digest_at": "2026-11-24T20:00:02Z",
@@ -221,7 +658,7 @@
       "oversight"
      ],
      "tldr": "Demonstrates that how attackers are selected in monitor evaluations can systematically bias results, undermining claims about monitor reliability.",
-     "group_rating": null,
+     "group_rating": 4,
      "picked": false,
      "read": false
     },
@@ -241,7 +678,7 @@
       "unlearning"
      ],
      "tldr": null,
-     "group_rating": null,
+     "group_rating": 4,
      "picked": false,
      "read": false
     },
