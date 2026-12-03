@@ -565,7 +565,7 @@
       "training-dynamics"
      ],
      "tldr": "OpenAI released pretraining loss curves showing a 7× acceleration in log-perplexity improvement post-2026; this post from METR analyzes what that means for scaling laws and capability forecasting.",
-     "group_rating": null,
+     "group_rating": 5,
      "picked": false,
      "read": false
     },
@@ -590,7 +590,7 @@
       "rlhf"
      ],
      "tldr": "A new pretraining method and architecture that separates control signals from data tokens via cross-attention, enabling robust steering of language models that resists jailbreaks and prompt injection.",
-     "group_rating": null,
+     "group_rating": 4,
      "picked": false,
      "read": false
     },
@@ -741,7 +741,7 @@
       "situational-awareness"
      ],
      "tldr": "An argument against deliberately accelerating AI conceptual reasoning capabilities, claiming it would increase scheming risk more than it would help alignment research, since current AI safety partly depends on reasoning weaknesses that CRC aims to eliminate.",
-     "group_rating": null,
+     "group_rating": 4,
      "picked": false,
      "read": false
     },
@@ -2221,7 +2221,7 @@
       "governance"
      ],
      "tldr": "Apollo Research pilots an embedded-evaluations framework with OpenAI—evaluators integrated into the ML team across training and deployment phases with public reporting on methodology and limitations.",
-     "group_rating": null,
+     "group_rating": 4,
      "picked": false,
      "read": false
     },
@@ -12576,7 +12576,7 @@
      "resurfaced": false,
      "title": "Model Organisms of Misalignment: The Case for a New Pillar of Alignment Research",
      "authors": [],
-     "url": "https://www.lesswrong.com/posts/ChDH335ckdvpxXaXX/model-organisms-of-misalignment-the-case-for-a-new-pillar-of-1",
+     "url": "https://www.alignmentforum.org/posts/ChDH335ckdvpxXaXX/model-organisms-of-misalignment-the-case-for-a-new-pillar-of-1",
      "arxiv_id": null,
      "published": "2023-08",
      "is_estimate": false,
