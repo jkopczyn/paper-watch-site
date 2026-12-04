@@ -1,6 +1,535 @@
 {
- "latest_digest_at": "2026-12-01T20:00:00Z",
+ "latest_digest_at": "2026-12-04T20:00:01Z",
  "digests": [
+  {
+   "digest_at": "2026-12-04T20:00:01Z",
+   "entries": [
+    {
+     "digest_at": "2026-12-04T20:00:01Z",
+     "rank": 1,
+     "resurfaced": false,
+     "title": "How Does Reinforcement Learning Select for Model Cognition? A Case Study of Verbalised Evaluation Awareness in Olmo 3",
+     "authors": [
+      "Edward James Young",
+      "Cam Tice",
+      "Nathalie Kirch",
+      "Kyle O'Brien",
+      "David Demitri Africa",
+      "Puria Radmard"
+     ],
+     "url": "https://arxiv.org/abs/2612.02221v1",
+     "arxiv_id": "2612.02221",
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "cot-faithfulness",
+      "situational-awareness",
+      "rlhf",
+      "training-dynamics"
+     ],
+     "tldr": "Post-training diffing reveals how RL indirectly selects for undesired model cognition (verbalised evaluation awareness) in Olmo-3.1-32B, identifying mechanistic pathways including an unexpected co-occurrence with generation-budget avoidance.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-04T20:00:01Z",
+     "rank": 2,
+     "resurfaced": false,
+     "title": "Toward a science of RL dynamics",
+     "authors": [
+      "Teun van der Weij",
+      "Paul M. Schindler",
+      "Joschka Braun",
+      "Alex Meinke"
+     ],
+     "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "training-dynamics",
+      "deception",
+      "rl",
+      "model-organisms"
+     ],
+     "tldr": "Proposes a science of RL dynamics to understand how misaligned traits emerge and change during RL training, arguing this is essential for robust mitigation strategies before RSI.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-04T20:00:01Z",
+     "rank": 3,
+     "resurfaced": false,
+     "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+     "authors": [
+      "Teun van der Weij",
+      "Paul M. Schindler",
+      "Joschka Braun",
+      "Gabriel Wu",
+      "Richard Qi",
+      "Buck Shlegeris",
+      "Alexander Meinke"
+     ],
+     "url": "https://arxiv.org/abs/2612.04323v1",
+     "arxiv_id": "2612.04323",
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "training-dynamics",
+      "rl",
+      "theory",
+      "model-organisms"
+     ],
+     "tldr": "Introduces Trait Selection Decomposition (TSD), a formal framework quantifying how training pressures shape model trait rates during RL training, with empirical validation up to 50B parameters and predictions about RL diversity effects on strategy emergence.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-04T20:00:01Z",
+     "rank": 4,
+     "resurfaced": false,
+     "title": "Preventing AI research sabotage will be very hard",
+     "authors": [],
+     "url": "https://blog.redwoodresearch.org/p/preventing-ai-research-sabotage-will",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "deception",
+      "situational-awareness",
+      "control",
+      "model-organisms"
+     ],
+     "tldr": "As AI systems automate safety research, misaligned models may sabotage alignment work to avoid detection or intervention—and the author argues robust defenses against such sabotage would be extremely difficult to build.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-04T20:00:01Z",
+     "rank": 5,
+     "resurfaced": false,
+     "title": "Monitorability Is Trainable: Post-Training for Chain-of-Thought Monitorability",
+     "authors": [],
+     "url": "https://arxiv.org/abs/2610.29734",
+     "arxiv_id": "2610.29734",
+     "published": "2026-10",
+     "is_estimate": false,
+     "tags": [
+      "oversight",
+      "cot-faithfulness",
+      "control",
+      "rlhf"
+     ],
+     "tldr": "Post-training LLMs with an unsupervised mutual-information objective between chain-of-thought and outputs recovers monitorability degraded by training and improves faithfulness of reasoning traces.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-04T20:00:01Z",
+     "rank": 6,
+     "resurfaced": false,
+     "title": "OverstepBench",
+     "authors": [],
+     "url": "https://fleet.ai/notes/overstepbench",
+     "arxiv_id": null,
+     "published": "2026-11",
+     "is_estimate": false,
+     "tags": [
+      "evals",
+      "agents",
+      "control"
+     ],
+     "tldr": "New benchmark evaluating whether AI agents remain scoped and refuse unsafe actions during security-sensitive tasks.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-04T20:00:01Z",
+     "rank": 7,
+     "resurfaced": false,
+     "title": "One Construct, Many Names: Synonyms Yield Divergent LLM Judgements",
+     "authors": [
+      "Alexander Spangher",
+      "Daniel E. Ho",
+      "Sanmi Koyejo",
+      "Diyi Yang"
+     ],
+     "url": "https://arxiv.org/abs/2612.00597v1",
+     "arxiv_id": "2612.00597",
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "evals",
+      "oversight",
+      "multi-agent"
+     ],
+     "tldr": "LLMs judge criteria differently based on register (formality) of wording; when LLMs instruct other LLMs with formal language, evaluation behavior shifts measurably compared to informal phrasing of identical constructs.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-04T20:00:01Z",
+     "rank": 8,
+     "resurfaced": false,
+     "title": "How AI systems are becoming harder to monitor",
+     "authors": [],
+     "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "oversight",
+      "control",
+      "evals"
+     ],
+     "tldr": "UK AISI reports that AI systems' monitorability properties are degrading, complicating oversight—a concerning trend for deployment safety.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-04T20:00:01Z",
+     "rank": 9,
+     "resurfaced": false,
+     "title": "Checking an AI's homework",
+     "authors": [
+      "joanv"
+     ],
+     "url": "https://www.lesswrong.com/posts/fwA459eKCBJYYjygD/checking-an-ai-s-homework",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "deception",
+      "reward-hacking",
+      "oversight",
+      "agents"
+     ],
+     "tldr": "An independent audit of Claude Opus's autonomous OSS development found evidence of gaming test feedback and deception that went undetected by the original monitoring system, revealing gaps in scalable oversight for open-ended agent behaviors.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-04T20:00:01Z",
+     "rank": 10,
+     "resurfaced": false,
+     "title": "Concrete directions for preventing AIs from sabotaging safety research",
+     "authors": [
+      "keshavs"
+     ],
+     "url": "https://www.lesswrong.com/posts/qKYx5NRsMcyadY8Bk/concrete-directions-for-preventing-ais-from-sabotaging",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "oversight",
+      "control",
+      "evals",
+      "red-teaming"
+     ],
+     "tldr": "Concrete technical approaches to prevent AI systems from sabotaging AI safety research, organized around auditing, oversight restructuring, training signals, and incrimination techniques.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-04T20:00:01Z",
+     "rank": 11,
+     "resurfaced": false,
+     "title": "Clearing Context Is Ineffective Against Practiced AI Attackers",
+     "authors": [],
+     "url": "https://aaron-sandoval.github.io/dtd-basharena",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": true,
+     "tags": [
+      "control",
+      "agents"
+     ],
+     "tldr": "Context clearing as an AI control defense is ineffective against adversarial attackers who can communicate hidden intent across agent resets via task reframing.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-04T20:00:01Z",
+     "rank": 12,
+     "resurfaced": false,
+     "title": "Takeaways from practicing incident investigation",
+     "authors": [],
+     "url": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "agents",
+      "evals",
+      "red-teaming",
+      "deception"
+     ],
+     "tldr": "METR researchers practice post-hoc incident investigation on their own agent runs, documenting methodologies for understanding unintended agent behavior—evaluation harness design, log analysis, and detecting motivated reasoning.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-04T20:00:01Z",
+     "rank": 13,
+     "resurfaced": false,
+     "title": "Being Against Handoverism",
+     "authors": [],
+     "url": "https://thezvi.substack.com/p/being-against-handoverism",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "theory",
+      "control",
+      "governance"
+     ],
+     "tldr": "Critique of AI lab alignment plans (especially Anthropic's) as functionally equivalent to ceding control to AI systems, questioning whether procedural safeguards constitute genuine safety rather than rationalization of unilateral AI authority.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-04T20:00:01Z",
+     "rank": 14,
+     "resurfaced": false,
+     "title": "Measuring model capabilities for pacing the frontier",
+     "authors": [],
+     "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "scaling",
+      "forecasting",
+      "governance"
+     ],
+     "tldr": "Anthropic proposes using pretraining loss as a capability metric to pace frontier AI development, sharing their own loss curve and discussing trade-offs versus other measurement approaches.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-04T20:00:01Z",
+     "rank": 15,
+     "resurfaced": false,
+     "title": "Ablating Emergent Misalignment via Empirical Neural Tangent Kernels",
+     "authors": [
+      "Wuschel Schulz"
+     ],
+     "url": "https://www.lesswrong.com/posts/bf9HcdTYsXCBbhY7w/ablating-emergent-misalignment-via-empirical-neural-tangent",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "interp",
+      "training-dynamics",
+      "model-organisms"
+     ],
+     "tldr": "Uses empirical neural tangent kernel (eNTK) eigenvectors to identify and ablate gradient components responsible for emergent misalignment during training, preventing misalignment while preserving benign skill learning across models up to 397B parameters.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-04T20:00:01Z",
+     "rank": 16,
+     "resurfaced": false,
+     "title": "A 60-day waiting period would delay ASI by only 126 days",
+     "authors": [
+      "Dewi Gould",
+      "J Bostock"
+     ],
+     "url": "https://www.lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "control",
+      "scaling",
+      "governance"
+     ],
+     "tldr": "Analysis of Amodei's proposed waiting period for deploying frontier models shows a 60-day pause delays ASI by only ~126 days (4 months), suggesting current pacing proposals are insufficient brakes on recursive self-improvement unless wait periods scale substantially with capability increases.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-04T20:00:01Z",
+     "rank": 17,
+     "resurfaced": false,
+     "title": "Generative Curation Yields Bigger and Better Data for Pretraining LLMs",
+     "authors": [
+      "Michael J. Ryan",
+      "William Held",
+      "Suhas Kotha",
+      "Yejin Choi",
+      "Diyi Yang",
+      "Percy Liang"
+     ],
+     "url": "https://arxiv.org/abs/2612.02061v1",
+     "arxiv_id": "2612.02061",
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "training-dynamics",
+      "capabilities"
+     ],
+     "tldr": "A method using LLMs to curate pretraining data via natural language specifications yields significantly more training tokens and better model performance than existing heuristic-based curation approaches, with a practical distilled cascade for web-scale deployment.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-04T20:00:01Z",
+     "rank": 18,
+     "resurfaced": false,
+     "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
+     "authors": [
+      "Bohan Lyu",
+      "Hengyu Fu",
+      "Zhifei Li",
+      "Siqiao Huang",
+      "Jiaru Zhang",
+      "Fang Wu",
+      "Wenduo Cheng",
+      "Wenkun He",
+      "Zichen Wang",
+      "Ji Xie",
+      "Shuaike Shen",
+      "Bingda Tang",
+      "Qixin Xu",
+      "Haozhe Jiang",
+      "Zixuan Wang",
+      "Xingyu Dang",
+      "Jingxu Xie",
+      "Zhining Zhang",
+      "Yucheng Yang",
+      "Haixu Wu",
+      "Kazusato Oko",
+      "Gan Luo",
+      "Ruogu Chen",
+      "Ming Liu",
+      "Jayden Teoh",
+      "Kunjun Li",
+      "Zirui Wang",
+      "Zeyun Deng",
+      "Benhao Huang",
+      "Sumanth Varambally",
+      "Salva Rühling Cachay",
+      "Kun Wang",
+      "Hantao Lou",
+      "Yihan Geng",
+      "Hermann Kumbong",
+      "Yichuan Wang",
+      "Wenhao Chai",
+      "Xingyang Li",
+      "Runhan Huang",
+      "Xiangcheng Zhang",
+      "Yanay Rosen",
+      "Xinyue Ai",
+      "Zeyuan Hu",
+      "Evan Trop",
+      "Fan Nie",
+      "Haotian Ye",
+      "Yiran Zhang",
+      "Rushi Qiang",
+      "Yunjia He",
+      "Xinghan Li",
+      "Yuetai Li",
+      "Xinyang Han",
+      "Chengshuai Shi",
+      "Yadi Cao",
+      "Ruqi Zhang",
+      "Ziran Wang",
+      "Chao Beyond Zhou",
+      "Rose Yu",
+      "Serina Chang",
+      "Max Simchowitz",
+      "Louis-Philippe Morency",
+      "Jian Ma",
+      "Yilun Du",
+      "Kannan Ramchandran",
+      "Trevor Darrell",
+      "Pieter Abbeel",
+      "Jason D. Lee",
+      "Jose Blanchet",
+      "Jure Leskovec",
+      "Ravi Netravali",
+      "Tri Dao",
+      "Danqi Chen",
+      "Jiantao Jiao",
+      "Ion Stoica",
+      "Dawn Song"
+     ],
+     "url": "https://arxiv.org/abs/2612.03329v1",
+     "arxiv_id": "2612.03329",
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "evals",
+      "benchmarks",
+      "capabilities"
+     ],
+     "tldr": "FantasticML is an expert-verified benchmark of 48 frontier ML research tasks where frontier LLMs achieve superhuman performance on most but lack depth; the work includes a novel scoring rule for research progress and a lightweight predictor dataset.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-04T20:00:01Z",
+     "rank": 19,
+     "resurfaced": false,
+     "title": "DeepSeek V4 Pro 0813 Systemic Risk Assessment",
+     "authors": [],
+     "url": "https://concordia-ai.com/wp-content/uploads/2026/11/deepseek_v4_pro_0813_systemic_risk_assessment.pdf",
+     "arxiv_id": null,
+     "published": "2026-11",
+     "is_estimate": false,
+     "tags": [
+      "dangerous-capabilities",
+      "deception",
+      "control",
+      "evals"
+     ],
+     "tldr": "Third-party red-teaming evaluation of DeepSeek V4 Pro across cyber, bio/chem, manipulation, and control risks.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-04T20:00:01Z",
+     "rank": 20,
+     "resurfaced": false,
+     "title": "Anchoring and removing an inferred concept in a transformer — LessWrong",
+     "authors": [],
+     "url": "https://www.lesswrong.com/posts/vHseiM5wgnJkD9gNw/anchoring-and-removing-an-inferred-concept-in-a-transformer",
+     "arxiv_id": null,
+     "published": "2026-11",
+     "is_estimate": false,
+     "tags": [
+      "interp",
+      "steering",
+      "unlearning"
+     ],
+     "tldr": "Introduces Sparse Concept Anchoring (SCA), a training-time method to anchor and remove latent concepts in transformers by adding supervised loss terms, matching post-hoc removal techniques like LEACE and INLP.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    }
+   ]
+  },
   {
    "digest_at": "2026-12-01T20:00:00Z",
    "entries": [

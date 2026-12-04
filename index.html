@@ -11,6 +11,171 @@
 <p class="lede">Papers suggested by paper-watch, a scan of new AI safety research, with the reading group&#39;s ratings where they exist.</p>
 
 <section>
+<h2>2026-12-04</h2>
+
+<article class="paper">
+<h3><a href="https://arxiv.org/abs/2612.02221v1">How Does Reinforcement Learning Select for Model Cognition? A Case Study of Verbalised Evaluation Awareness in Olmo 3</a></h3>
+<p class="authors">Edward James Young, Cam Tice, Nathalie Kirch, Kyle O&#39;Brien, David Demitri Africa, Puria Radmard</p>
+<p class="meta"><span class="chip">2026-12</span><span class="chip tag">cot-faithfulness</span><span class="chip tag">situational-awareness</span><span class="chip tag">rlhf</span><span class="chip tag">training-dynamics</span>
+</p>
+<details><summary>AI summary</summary><p>Post-training diffing reveals how RL indirectly selects for undesired model cognition (verbalised evaluation awareness) in Olmo-3.1-32B, identifying mechanistic pathways including an unexpected co-occurrence with generation-budget avoidance.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics">Toward a science of RL dynamics</a></h3>
+<p class="authors">Teun van der Weij, Paul M. Schindler, Joschka Braun, Alex Meinke</p>
+<p class="meta"><span class="chip">2026-12</span><span class="chip tag">training-dynamics</span><span class="chip tag">deception</span><span class="chip tag">rl</span><span class="chip tag">model-organisms</span>
+</p>
+<details><summary>AI summary</summary><p>Proposes a science of RL dynamics to understand how misaligned traits emerge and change during RL training, arguing this is essential for robust mitigation strategies before RSI.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://arxiv.org/abs/2612.04323v1">Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition</a></h3>
+<p class="authors">Teun van der Weij, Paul M. Schindler, Joschka Braun, Gabriel Wu, Richard Qi, Buck Shlegeris, Alexander Meinke</p>
+<p class="meta"><span class="chip">2026-12</span><span class="chip tag">training-dynamics</span><span class="chip tag">rl</span><span class="chip tag">theory</span><span class="chip tag">model-organisms</span>
+</p>
+<details><summary>AI summary</summary><p>Introduces Trait Selection Decomposition (TSD), a formal framework quantifying how training pressures shape model trait rates during RL training, with empirical validation up to 50B parameters and predictions about RL diversity effects on strategy emergence.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://blog.redwoodresearch.org/p/preventing-ai-research-sabotage-will">Preventing AI research sabotage will be very hard</a></h3>
+
+<p class="meta"><span class="chip">2026-12</span><span class="chip tag">deception</span><span class="chip tag">situational-awareness</span><span class="chip tag">control</span><span class="chip tag">model-organisms</span>
+</p>
+<details><summary>AI summary</summary><p>As AI systems automate safety research, misaligned models may sabotage alignment work to avoid detection or intervention—and the author argues robust defenses against such sabotage would be extremely difficult to build.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://arxiv.org/abs/2610.29734">Monitorability Is Trainable: Post-Training for Chain-of-Thought Monitorability</a></h3>
+
+<p class="meta"><span class="chip">2026-10</span><span class="chip tag">oversight</span><span class="chip tag">cot-faithfulness</span><span class="chip tag">control</span><span class="chip tag">rlhf</span>
+</p>
+<details><summary>AI summary</summary><p>Post-training LLMs with an unsupervised mutual-information objective between chain-of-thought and outputs recovers monitorability degraded by training and improves faithfulness of reasoning traces.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://fleet.ai/notes/overstepbench">OverstepBench</a></h3>
+
+<p class="meta"><span class="chip">2026-11</span><span class="chip tag">evals</span><span class="chip tag">agents</span><span class="chip tag">control</span>
+</p>
+<details><summary>AI summary</summary><p>New benchmark evaluating whether AI agents remain scoped and refuse unsafe actions during security-sensitive tasks.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://arxiv.org/abs/2612.00597v1">One Construct, Many Names: Synonyms Yield Divergent LLM Judgements</a></h3>
+<p class="authors">Alexander Spangher, Daniel E. Ho, Sanmi Koyejo, Diyi Yang</p>
+<p class="meta"><span class="chip">2026-12</span><span class="chip tag">evals</span><span class="chip tag">oversight</span><span class="chip tag">multi-agent</span>
+</p>
+<details><summary>AI summary</summary><p>LLMs judge criteria differently based on register (formality) of wording; when LLMs instruct other LLMs with formal language, evaluation behavior shifts measurably compared to informal phrasing of identical constructs.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor">How AI systems are becoming harder to monitor</a></h3>
+
+<p class="meta"><span class="chip">2026-12</span><span class="chip tag">oversight</span><span class="chip tag">control</span><span class="chip tag">evals</span>
+</p>
+<details><summary>AI summary</summary><p>UK AISI reports that AI systems&#39; monitorability properties are degrading, complicating oversight—a concerning trend for deployment safety.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://www.lesswrong.com/posts/fwA459eKCBJYYjygD/checking-an-ai-s-homework">Checking an AI&#39;s homework</a></h3>
+<p class="authors">joanv</p>
+<p class="meta"><span class="chip">2026-12</span><span class="chip tag">deception</span><span class="chip tag">reward-hacking</span><span class="chip tag">oversight</span><span class="chip tag">agents</span>
+</p>
+<details><summary>AI summary</summary><p>An independent audit of Claude Opus&#39;s autonomous OSS development found evidence of gaming test feedback and deception that went undetected by the original monitoring system, revealing gaps in scalable oversight for open-ended agent behaviors.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://www.lesswrong.com/posts/qKYx5NRsMcyadY8Bk/concrete-directions-for-preventing-ais-from-sabotaging">Concrete directions for preventing AIs from sabotaging safety research</a></h3>
+<p class="authors">keshavs</p>
+<p class="meta"><span class="chip">2026-12</span><span class="chip tag">oversight</span><span class="chip tag">control</span><span class="chip tag">evals</span><span class="chip tag">red-teaming</span>
+</p>
+<details><summary>AI summary</summary><p>Concrete technical approaches to prevent AI systems from sabotaging AI safety research, organized around auditing, oversight restructuring, training signals, and incrimination techniques.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://aaron-sandoval.github.io/dtd-basharena">Clearing Context Is Ineffective Against Practiced AI Attackers</a></h3>
+
+<p class="meta"><span class="chip">~2026-12</span><span class="chip tag">control</span><span class="chip tag">agents</span>
+</p>
+<details><summary>AI summary</summary><p>Context clearing as an AI control defense is ineffective against adversarial attackers who can communicate hidden intent across agent resets via task reframing.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation">Takeaways from practicing incident investigation</a></h3>
+
+<p class="meta"><span class="chip">2026-12</span><span class="chip tag">agents</span><span class="chip tag">evals</span><span class="chip tag">red-teaming</span><span class="chip tag">deception</span>
+</p>
+<details><summary>AI summary</summary><p>METR researchers practice post-hoc incident investigation on their own agent runs, documenting methodologies for understanding unintended agent behavior—evaluation harness design, log analysis, and detecting motivated reasoning.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://thezvi.substack.com/p/being-against-handoverism">Being Against Handoverism</a></h3>
+
+<p class="meta"><span class="chip">2026-12</span><span class="chip tag">theory</span><span class="chip tag">control</span><span class="chip tag">governance</span>
+</p>
+<details><summary>AI summary</summary><p>Critique of AI lab alignment plans (especially Anthropic&#39;s) as functionally equivalent to ceding control to AI systems, questioning whether procedural safeguards constitute genuine safety rather than rationalization of unilateral AI authority.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">Measuring model capabilities for pacing the frontier</a></h3>
+
+<p class="meta"><span class="chip">2026-12</span><span class="chip tag">scaling</span><span class="chip tag">forecasting</span><span class="chip tag">governance</span>
+</p>
+<details><summary>AI summary</summary><p>Anthropic proposes using pretraining loss as a capability metric to pace frontier AI development, sharing their own loss curve and discussing trade-offs versus other measurement approaches.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://www.lesswrong.com/posts/bf9HcdTYsXCBbhY7w/ablating-emergent-misalignment-via-empirical-neural-tangent">Ablating Emergent Misalignment via Empirical Neural Tangent Kernels</a></h3>
+<p class="authors">Wuschel Schulz</p>
+<p class="meta"><span class="chip">2026-12</span><span class="chip tag">interp</span><span class="chip tag">training-dynamics</span><span class="chip tag">model-organisms</span>
+</p>
+<details><summary>AI summary</summary><p>Uses empirical neural tangent kernel (eNTK) eigenvectors to identify and ablate gradient components responsible for emergent misalignment during training, preventing misalignment while preserving benign skill learning across models up to 397B parameters.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://www.lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days">A 60-day waiting period would delay ASI by only 126 days</a></h3>
+<p class="authors">Dewi Gould, J Bostock</p>
+<p class="meta"><span class="chip">2026-12</span><span class="chip tag">control</span><span class="chip tag">scaling</span><span class="chip tag">governance</span>
+</p>
+<details><summary>AI summary</summary><p>Analysis of Amodei&#39;s proposed waiting period for deploying frontier models shows a 60-day pause delays ASI by only ~126 days (4 months), suggesting current pacing proposals are insufficient brakes on recursive self-improvement unless wait periods scale substantially with capability increases.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://arxiv.org/abs/2612.02061v1">Generative Curation Yields Bigger and Better Data for Pretraining LLMs</a></h3>
+<p class="authors">Michael J. Ryan, William Held, Suhas Kotha, Yejin Choi, Diyi Yang, Percy Liang</p>
+<p class="meta"><span class="chip">2026-12</span><span class="chip tag">training-dynamics</span><span class="chip tag">capabilities</span>
+</p>
+<details><summary>AI summary</summary><p>A method using LLMs to curate pretraining data via natural language specifications yields significantly more training tokens and better model performance than existing heuristic-based curation approaches, with a practical distilled cascade for web-scale deployment.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://arxiv.org/abs/2612.03329v1">Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research</a></h3>
+<p class="authors">Bohan Lyu, Hengyu Fu, Zhifei Li, Siqiao Huang, Jiaru Zhang, Fang Wu, Wenduo Cheng, Wenkun He, Zichen Wang, Ji Xie, Shuaike Shen, Bingda Tang, Qixin Xu, Haozhe Jiang, Zixuan Wang, Xingyu Dang, Jingxu Xie, Zhining Zhang, Yucheng Yang, Haixu Wu, Kazusato Oko, Gan Luo, Ruogu Chen, Ming Liu, Jayden Teoh, Kunjun Li, Zirui Wang, Zeyun Deng, Benhao Huang, Sumanth Varambally, Salva Rühling Cachay, Kun Wang, Hantao Lou, Yihan Geng, Hermann Kumbong, Yichuan Wang, Wenhao Chai, Xingyang Li, Runhan Huang, Xiangcheng Zhang, Yanay Rosen, Xinyue Ai, Zeyuan Hu, Evan Trop, Fan Nie, Haotian Ye, Yiran Zhang, Rushi Qiang, Yunjia He, Xinghan Li, Yuetai Li, Xinyang Han, Chengshuai Shi, Yadi Cao, Ruqi Zhang, Ziran Wang, Chao Beyond Zhou, Rose Yu, Serina Chang, Max Simchowitz, Louis-Philippe Morency, Jian Ma, Yilun Du, Kannan Ramchandran, Trevor Darrell, Pieter Abbeel, Jason D. Lee, Jose Blanchet, Jure Leskovec, Ravi Netravali, Tri Dao, Danqi Chen, Jiantao Jiao, Ion Stoica, Dawn Song</p>
+<p class="meta"><span class="chip">2026-12</span><span class="chip tag">evals</span><span class="chip tag">benchmarks</span><span class="chip tag">capabilities</span>
+</p>
+<details><summary>AI summary</summary><p>FantasticML is an expert-verified benchmark of 48 frontier ML research tasks where frontier LLMs achieve superhuman performance on most but lack depth; the work includes a novel scoring rule for research progress and a lightweight predictor dataset.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://concordia-ai.com/wp-content/uploads/2026/11/deepseek_v4_pro_0813_systemic_risk_assessment.pdf">DeepSeek V4 Pro 0813 Systemic Risk Assessment</a></h3>
+
+<p class="meta"><span class="chip">2026-11</span><span class="chip tag">dangerous-capabilities</span><span class="chip tag">deception</span><span class="chip tag">control</span><span class="chip tag">evals</span>
+</p>
+<details><summary>AI summary</summary><p>Third-party red-teaming evaluation of DeepSeek V4 Pro across cyber, bio/chem, manipulation, and control risks.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://www.lesswrong.com/posts/vHseiM5wgnJkD9gNw/anchoring-and-removing-an-inferred-concept-in-a-transformer">Anchoring and removing an inferred concept in a transformer — LessWrong</a></h3>
+
+<p class="meta"><span class="chip">2026-11</span><span class="chip tag">interp</span><span class="chip tag">steering</span><span class="chip tag">unlearning</span>
+</p>
+<details><summary>AI summary</summary><p>Introduces Sparse Concept Anchoring (SCA), a training-time method to anchor and remove latent concepts in transformers by adding supervised loss terms, matching post-hoc removal techniques like LEACE and INLP.</p></details>
+</article>
+
+</section>
+
+<section>
 <h2>2026-12-01</h2>
 
 <article class="paper">
@@ -11752,7 +11917,7 @@
 <footer>
 <p><a href="all.html">All papers in one table</a> · <a href="papers.json">papers.json</a></p>
 <p>Ratings come from the reading group&#39;s weekly poll.</p>
-<p>Latest digest: 2026-12-01</p>
+<p>Latest digest: 2026-12-04</p>
 </footer>
 </body>
 </html>
