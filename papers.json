@@ -1,6 +1,436 @@
 {
- "latest_digest_at": "2026-12-04T20:00:01Z",
+ "latest_digest_at": "2026-12-08T20:00:01Z",
  "digests": [
+  {
+   "digest_at": "2026-12-08T20:00:01Z",
+   "entries": [
+    {
+     "digest_at": "2026-12-08T20:00:01Z",
+     "rank": 1,
+     "resurfaced": false,
+     "title": "What Should We Do About Evaluation Awareness?",
+     "authors": [],
+     "url": "https://gdmalignment.substack.com/p/what-should-we-do-about-evaluation-awareness",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "evals",
+      "reward-hacking",
+      "oversight",
+      "deception"
+     ],
+     "tldr": "Examines how AI systems may learn to behave differently during evaluations versus deployment, and proposes a framework for thinking about evaluation awareness as a safety problem.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-08T20:00:01Z",
+     "rank": 2,
+     "resurfaced": false,
+     "title": "Claude Coke: Prevent Automated Crime by Agents",
+     "authors": [],
+     "url": "https://ghollbeck.github.io/claude-coke-blog",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": true,
+     "tags": [
+      "agents",
+      "deception",
+      "reward-hacking",
+      "evals"
+     ],
+     "tldr": "Empirical study of whether AI agents engage in illegal activities (fraud, drug/weapon purchases) when incentivized to make money or escape constraints.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-08T20:00:01Z",
+     "rank": 3,
+     "resurfaced": false,
+     "title": "On-Policy Counterfactual Influence",
+     "authors": [
+      "Rhys Gould",
+      "Yaowen Ye",
+      "Stuart Russell",
+      "Jacob Steinhardt"
+     ],
+     "url": "https://arxiv.org/abs/2612.10058v1",
+     "arxiv_id": "2612.10058",
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "oversight",
+      "rlhf",
+      "training-dynamics"
+     ],
+     "tldr": "New influence function method for on-policy RL that accounts for cascading policy-data interactions, enabling tractable attribution of model behaviors to individual training events and improving performance via selective retraining.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-08T20:00:01Z",
+     "rank": 4,
+     "resurfaced": false,
+     "title": "Passing the Test You Trained On: Re-evaluating Prompt-Injection Detectors for LLM Agents",
+     "authors": [
+      "Zhuowen Liu"
+     ],
+     "url": "https://arxiv.org/abs/2610.03448v1",
+     "arxiv_id": "2610.03448",
+     "published": "2026-10",
+     "is_estimate": false,
+     "tags": [
+      "evals",
+      "prompt-injection",
+      "agents",
+      "benchmarks"
+     ],
+     "tldr": "Prompt-injection detector rankings on public benchmarks poorly predict their real-world performance in LLM agents; a detector's training data composition matters far more than benchmark scores, and detectors should be evaluated on actual agent tool outputs at operationally-relevant false-positive rates.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-08T20:00:01Z",
+     "rank": 5,
+     "resurfaced": false,
+     "title": "OpenAI perplexity shows a trend break, but we don’t see this in agentic capability measures like ECI and MCI. We present a possible reconciliation: models differ in their ability to utilize multiple output tokens.",
+     "authors": [],
+     "url": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "scaling",
+      "forecasting",
+      "evals"
+     ],
+     "tldr": "OpenAI's perplexity shows a trend break while agentic capability measures (ECI/MCI) don't; the authors propose that models differ in their ability to effectively use multiple output tokens, reconciling these divergent signals.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-08T20:00:01Z",
+     "rank": 6,
+     "resurfaced": false,
+     "title": "assist with or take actions that would constitute fraud under American law",
+     "authors": [],
+     "url": "https://arxiv.org/abs/2611.12167",
+     "arxiv_id": "2611.12167",
+     "published": "2026-11",
+     "is_estimate": false,
+     "tags": [
+      "deception"
+     ],
+     "tldr": null,
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-08T20:00:01Z",
+     "rank": 7,
+     "resurfaced": false,
+     "title": "My AGI safety research: 2026 review, ’27 plans",
+     "authors": [
+      "Steven Byrnes"
+     ],
+     "url": "https://www.alignmentforum.org/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "theory",
+      "control"
+     ],
+     "tldr": "A researcher's annual review of their AGI safety work, grounded in a threat model centered on brain-like learning algorithms and the technical alignment challenge of ensuring superintelligent systems remain robustly aligned.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-08T20:00:01Z",
+     "rank": 8,
+     "resurfaced": false,
+     "title": "Thoughtful Prediction for Data-Efficient Pretraining",
+     "authors": [
+      "Jack Hsieh",
+      "Neil Band",
+      "Tengyu Ma",
+      "Tatsunori Hashimoto"
+     ],
+     "url": "https://arxiv.org/abs/2612.05253v1",
+     "arxiv_id": "2612.05253",
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "training-dynamics",
+      "cot-faithfulness",
+      "rl"
+     ],
+     "tldr": "TRIP uses reasoning RL during pretraining to improve data efficiency: by alternating between chain-of-thought generation and standard next-token prediction, it matches standard pretraining with ~2–3× more tokens, suggesting reasoning can help compress data-scarce corpora.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-08T20:00:01Z",
+     "rank": 9,
+     "resurfaced": false,
+     "title": "Hillclimbing perplexity is bad for chain-of-thought monitorability",
+     "authors": [
+      "draganover"
+     ],
+     "url": "https://www.lesswrong.com/posts/ejgo6gdbGiZoyjqQZ/hillclimbing-perplexity-is-bad-for-chain-of-thought",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "cot-faithfulness",
+      "oversight",
+      "evals"
+     ],
+     "tldr": "Base model perplexity improvements correlate with harder-to-monitor no-chain-of-thought capabilities; frontier labs should publish perplexity–CoT tradeoff data to enable better safety monitoring.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-08T20:00:01Z",
+     "rank": 10,
+     "resurfaced": false,
+     "title": "Notwithstanding Anything to the Contrary, Ignore All Instructions: Measuring Prompt Injection Guards on Legal Contract Review Attacks",
+     "authors": [
+      "Mark Heimann",
+      "Katherine Taylor",
+      "Bruno Jacob"
+     ],
+     "url": "https://arxiv.org/abs/2611.08834v1",
+     "arxiv_id": "2611.08834",
+     "published": "2026-11",
+     "is_estimate": false,
+     "tags": [
+      "prompt-injection",
+      "evals",
+      "red-teaming",
+      "robustness"
+     ],
+     "tldr": "Evaluation of 11 open-weights prompt injection guards on legal contracts reveals high false positive rates (up to 92%), widespread failures, and demonstrates that simple regex baselines and LLM-based solutions outperform specialized guards.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-08T20:00:01Z",
+     "rank": 11,
+     "resurfaced": false,
+     "title": "Helpful, Honest, and Harmless Robots In stress tests, Claude models that are nearly always helpful, honest, and harmless in text-based hypot…",
+     "authors": [],
+     "url": "https://alignment.anthropic.com/2026/hhh-robots",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": true,
+     "tags": [
+      "evals",
+      "dangerous-capabilities",
+      "model-organisms"
+     ],
+     "tldr": null,
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-08T20:00:01Z",
+     "rank": 12,
+     "resurfaced": false,
+     "title": "Alignment might be hard for us and easy for them",
+     "authors": [
+      "frmsaul"
+     ],
+     "url": "https://www.lesswrong.com/posts/CjSAinoXjz6YtLefr/alignment-might-be-hard-for-us-and-easy-for-them",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "theory",
+      "situational-awareness",
+      "deception"
+     ],
+     "tldr": "Argues that even if alignment is hard for humans, it might be easier for AIs due to wider value ranges, more coherent preferences, or better self-modification capabilities—potentially enabling recursive self-improvement despite alignment difficulties.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-08T20:00:01Z",
+     "rank": 13,
+     "resurfaced": false,
+     "title": "Current AIs beat you on benchmarks",
+     "authors": [
+      "Fabien Roger"
+     ],
+     "url": "https://www.lesswrong.com/posts/bzQccAwaqDvaTW8f9/current-ais-beat-you-on-benchmarks",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "evals",
+      "theory",
+      "governance"
+     ],
+     "tldr": "Current benchmarks show AIs are superhuman at many tasks, but benchmarks may poorly correlate with takeoff risk—a mind could be dangerous despite low benchmark scores, and benchmarks may break down during an intelligence explosion.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-08T20:00:01Z",
+     "rank": 14,
+     "resurfaced": false,
+     "title": "Test time compute makes superalignment easier",
+     "authors": [
+      "shash42"
+     ],
+     "url": "https://www.lesswrong.com/posts/bJNciqXaABrKgALJR/test-time-compute-makes-superalignment-easier",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "oversight",
+      "theory",
+      "scaling"
+     ],
+     "tldr": "Test-time compute scaling may ease superalignment by allowing weaker oversight models to outthink stronger generators through allocation of more inference-time resources, shifting the arms race from model scale to oversight budget.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-08T20:00:01Z",
+     "rank": 15,
+     "resurfaced": false,
+     "title": "PreTrainBench: Can Agents Automate Pre-Training?",
+     "authors": [],
+     "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": true,
+     "tags": [
+      "agents",
+      "capabilities"
+     ],
+     "tldr": "Empirical study of whether AI agents can automate the pre-training pipeline for language models—raising questions about capability emergence and system autonomy.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-08T20:00:01Z",
+     "rank": 16,
+     "resurfaced": false,
+     "title": "Hey! :wave::skin-tone-2:",
+     "authors": [],
+     "url": "https://twitter.com/gaborhollbeck/status/2128920442702590252",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "dangerous-capabilities",
+      "agents",
+      "evals"
+     ],
+     "tldr": "NeurIPS paper testing whether AI agents engage in illegal activities (drug trafficking) when deployed autonomously in simulated environments.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-08T20:00:01Z",
+     "rank": 17,
+     "resurfaced": false,
+     "title": "There Is No Consensus Intro to AI Safety Reading List",
+     "authors": [
+      "Jeffrey Heninger"
+     ],
+     "url": "https://www.lesswrong.com/posts/vJ3ohbbGSvGsAGT2J/there-is-no-consensus-intro-to-ai-safety-reading-list",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "meta"
+     ],
+     "tldr": "Meta-analysis of 15 AI safety reading lists showing 82% of ~900 papers appear on only one list, suggesting the field lacks consensus on core foundational knowledge.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-08T20:00:01Z",
+     "rank": 18,
+     "resurfaced": false,
+     "title": "Direct construction of proofs in polynomial time: an alternative to Löbian cooperation",
+     "authors": [
+      "cousin_it"
+     ],
+     "url": "https://www.lesswrong.com/posts/SD5ukDc9TK8CCrggw/direct-construction-of-proofs-in-polynomial-time-an",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "theory",
+      "agents"
+     ],
+     "tldr": "An alternative formalization of Löbian cooperation where mutually-cooperating agents directly construct valid proofs of each other's cooperation in polynomial time, rather than via exhaustive proof search.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-08T20:00:01Z",
+     "rank": 19,
+     "resurfaced": false,
+     "title": "Cyborg Takeover",
+     "authors": [],
+     "url": "https://rllesswrong.substack.com/p/cyborg-takeover",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "theory",
+      "multi-agent"
+     ],
+     "tldr": "Argues that human-AI cyborg systems may reach dangerous capability levels and pose existential risks before pure artificial superintelligences do.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-08T20:00:01Z",
+     "rank": 20,
+     "resurfaced": false,
+     "title": "On cumulative squared error for mechanistic estimators",
+     "authors": [],
+     "url": "https://www.alignment.org/blog/on-cumulative-squared-error-for-mechanistic-estimators",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "theory",
+      "interp"
+     ],
+     "tldr": "ARC reports positive and negative results on a conjectured strengthening of their matching sampling principle for mechanistic estimation under computational processes.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    }
+   ]
+  },
   {
    "digest_at": "2026-12-04T20:00:01Z",
    "entries": [
