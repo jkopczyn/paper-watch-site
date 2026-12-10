@@ -241,7 +241,7 @@
       "model-organisms"
      ],
      "tldr": null,
-     "group_rating": null,
+     "group_rating": 2,
      "picked": false,
      "read": false
     },
@@ -366,7 +366,7 @@
       "meta"
      ],
      "tldr": "Meta-analysis of 15 AI safety reading lists showing 82% of ~900 papers appear on only one list, suggesting the field lacks consensus on core foundational knowledge.",
-     "group_rating": null,
+     "group_rating": 4,
      "picked": false,
      "read": false
     },
@@ -986,7 +986,7 @@
       "model-organisms"
      ],
      "tldr": "RL training can amplify latent backdoors planted during SFT from <1% to 40–98% success rates on training distribution, and persist as biases in deployment, with minimal detectability using current guard mechanisms.",
-     "group_rating": null,
+     "group_rating": 4,
      "picked": false,
      "read": false
     },
@@ -1109,7 +1109,7 @@
       "interp"
      ],
      "tldr": "J-Lens loudness, derived from Jacobian-based analysis of model activations, predicts which layers and token positions contain decodable signal about a task-relevant variable without requiring labeled probes or training.",
-     "group_rating": null,
+     "group_rating": 4,
      "picked": false,
      "read": false
     },
