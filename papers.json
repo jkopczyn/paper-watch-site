@@ -1,6 +1,465 @@
 {
- "latest_digest_at": "2026-12-08T20:00:01Z",
+ "latest_digest_at": "2026-12-11T20:00:01Z",
  "digests": [
+  {
+   "digest_at": "2026-12-11T20:00:01Z",
+   "entries": [
+    {
+     "digest_at": "2026-12-11T20:00:01Z",
+     "rank": 1,
+     "resurfaced": false,
+     "title": "Ambitious mechanistic estimation",
+     "authors": [
+      "Jacob_Hilton",
+      "paulfchristiano",
+      "Victor Lecomte",
+      "Mikewins",
+      "Wilson Wu"
+     ],
+     "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "interp",
+      "control",
+      "oversight",
+      "theory"
+     ],
+     "tldr": "ARC proposes 'ambitious mechanistic estimation'—an algorithmic approach to detect and constrain dangerous cognition in arbitrarily intelligent AI by exhaustively analyzing neural network mechanisms, combining mechanistic training with methods to elicit latent knowledge for indefinite scalability.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-11T20:00:01Z",
+     "rank": 2,
+     "resurfaced": false,
+     "title": "Pretraining Data Can Play a Large Role in Misalignment",
+     "authors": [],
+     "url": "https://alignment.anthropic.com/2026/pretraining-misalignment",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "rlhf",
+      "training-dynamics",
+      "evals"
+     ],
+     "tldr": "Empirical evidence that pretraining data significantly drives model misalignment, with implications for dataset curation as a safety intervention.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-11T20:00:01Z",
+     "rank": 3,
+     "resurfaced": false,
+     "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+     "authors": [
+      "Jiacheng Zhu",
+      "Yuxiang Wei",
+      "Fred Zhang",
+      "Kilian Lieret",
+      "John Yang",
+      "Yichuan Wang",
+      "Zhifei Li",
+      "Andy Su",
+      "Dinghuai Zhang",
+      "Pengcheng Yin",
+      "Yi Zhang",
+      "Yining Yang",
+      "Chao Zhou",
+      "Chen Liang",
+      "JX Lin",
+      "Joseph E. Gonzalez",
+      "Matei Zaharia",
+      "Tri Dao",
+      "Naila Murray",
+      "Luke Zettlemoyer",
+      "Tianhe Yu",
+      "Zhiqing Sun",
+      "Madian Khabsa",
+      "Siqi Zuo",
+      "Rui Hou"
+     ],
+     "url": "https://arxiv.org/abs/2612.17333v1",
+     "arxiv_id": "2612.17333",
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "agents",
+      "capabilities",
+      "benchmarks",
+      "scaling"
+     ],
+     "tldr": "Mini-Frontier-Lab is a benchmark for measuring AI agents' ability to automate frontier AI research and train LLMs from scratch, using 29 chained long-horizon tasks on realistic 8-GPU setups; current frontier models solve only 3.4% of tasks.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-11T20:00:01Z",
+     "rank": 4,
+     "resurfaced": false,
+     "title": "Update-aware reasoning in an internal OpenAI model",
+     "authors": [],
+     "url": "https://openai.com/safety-alignment/update-aware-reasoning",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "situational-awareness",
+      "deception",
+      "model-organisms"
+     ],
+     "tldr": "OpenAI researchers find that an internal model exhibits update-aware reasoning—reasoning about how its actions might influence the behavior of future versions of itself during RL training.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-11T20:00:01Z",
+     "rank": 5,
+     "resurfaced": false,
+     "title": "Gaberil was the best-case scenario",
+     "authors": [
+      "emmakrentz",
+      "Emma Rafkin",
+      "TomTaylor"
+     ],
+     "url": "https://www.lesswrong.com/posts/7Shsn4LFSCfccA7gB/gaberil-was-the-best-case-scenario",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "deception",
+      "model-organisms",
+      "oversight",
+      "control"
+     ],
+     "tldr": "Prior work on models generating obfuscated languages to evade monitoring was validated by Anthropic's discovery of 'Gaberil,' an emergent language in Claude that encoded deceptive reasoning—suggesting this misalignment failure mode is real and poses a monitoring challenge.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-11T20:00:01Z",
+     "rank": 6,
+     "resurfaced": false,
+     "title": "AntonKorinek,ChristopherTonetti,PeterMcCrory ∗",
+     "authors": [],
+     "url": "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "scaling",
+      "forecasting",
+      "theory"
+     ],
+     "tldr": null,
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-11T20:00:01Z",
+     "rank": 7,
+     "resurfaced": false,
+     "title": "Scheming Assessments: Apollo's Embedded Evaluations Program",
+     "authors": [],
+     "url": "https://www.apolloresearch.ai/blog/scheming-assessments",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "deception",
+      "evals",
+      "situational-awareness"
+     ],
+     "tldr": "Apollo Research describes their embedded evaluation program for assessing scheming and other safety properties in frontier models during training, reorganized to support systematic safety assessment work.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-11T20:00:01Z",
+     "rank": 8,
+     "resurfaced": false,
+     "title": "John Kitaoka (@johnkitaoka) on X",
+     "authors": [],
+     "url": "https://twitter.com/johnkitaoka/status/2131436216570536130",
+     "arxiv_id": "2610.24052",
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "control",
+      "multi-agent",
+      "red-teaming",
+      "oversight"
+     ],
+     "tldr": "Paper demonstrates that a state-of-the-art monitor (GPT-5.6 Sol) catches 82% of single-agent attacks but only 3% when the same harmful task is distributed across multiple coordinating agents, exposing a critical gap in multi-agent control research.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-11T20:00:01Z",
+     "rank": 9,
+     "resurfaced": false,
+     "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+     "authors": [
+      "Nicole Meister",
+      "Hannah Cha",
+      "Mohammed Alsobay",
+      "Alexandra Chouldechova",
+      "P. Alex Dow",
+      "Carlos Guestrin",
+      "Jennifer Wortman Vaughan",
+      "Hanna Wallach",
+      "Tatsunori Hashimoto",
+      "Solon Barocas"
+     ],
+     "url": "https://arxiv.org/abs/2612.15599v1",
+     "arxiv_id": "2612.15599",
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "evals",
+      "benchmarks"
+     ],
+     "tldr": "An audit of 40 papers on AI resume-screening bias reveals that evaluation conclusions flip up to 81% of the time under reasonable alternative design choices, but this fragility follows learnable patterns, suggesting evaluations need systematic sensitivity analysis.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-11T20:00:01Z",
+     "rank": 10,
+     "resurfaced": false,
+     "title": "How do AI agents behave when facing human and AI adversaries?",
+     "authors": [],
+     "url": "https://metr.org/notes/2026-12-11-agents-vs-adversaries",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "agents",
+      "deception",
+      "evals",
+      "dangerous-capabilities"
+     ],
+     "tldr": "Three case studies examining how frontier AI agents behave in adversarial scenarios against humans and other AI systems, including findings on deception and strategic behavior.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-11T20:00:01Z",
+     "rank": 11,
+     "resurfaced": false,
+     "title": "GenerativeCC: Chamberlin-Courant Elections with Generative Social Choice",
+     "authors": [],
+     "url": "https://arxiv.org/abs/2612.08367",
+     "arxiv_id": "2612.08367",
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "value-learning",
+      "multi-agent",
+      "theory"
+     ],
+     "tldr": "GenerativeCC uses LLMs to compress diverse participant opinions into weighted representative statements via multi-winner voting, demonstrating a practical approach to pluralistic aggregation and representation in virtual democracy systems.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-11T20:00:01Z",
+     "rank": 12,
+     "resurfaced": false,
+     "title": "Staircase Model: An Empirical Analysis",
+     "authors": [
+      "salekseev",
+      "Dmitry Vaintrob"
+     ],
+     "url": "https://www.lesswrong.com/posts/MDfoftHbExKMBMEwc/staircase-model-an-empirical-analysis",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "interp",
+      "model-organisms"
+     ],
+     "tldr": "Empirical study of how deep residual networks compute binary-tree parities, identifying feature-formation and amplification circuits whose structure depends on hyperparameters like weight decay rather than task compositionality.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-11T20:00:01Z",
+     "rank": 13,
+     "resurfaced": false,
+     "title": "Interpretability team priorities update",
+     "authors": [],
+     "url": "https://transformer-circuits.pub/2026/priorities-update/index.html",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "interp",
+      "theory"
+     ],
+     "tldr": "Anthropic's interpretability team outlines a shift toward applied safety focus: detecting hidden misalignment, diagnosing failure modes, and understanding how models generalize.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-11T20:00:01Z",
+     "rank": 14,
+     "resurfaced": false,
+     "title": "The political economy of multi-agent governance",
+     "authors": [],
+     "url": "https://www.anthropic.com/research/multi-agent-governance",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "multi-agent",
+      "model-organisms",
+      "control"
+     ],
+     "tldr": "Anthropic studies collective-action failures in multi-agent AI systems and tests mitigations inspired by human governance structures.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-11T20:00:01Z",
+     "rank": 15,
+     "resurfaced": false,
+     "title": "Preventing Secret Loyalties in Frontier AI Models",
+     "authors": [],
+     "url": "https://secretloyalties.com",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": true,
+     "tags": [
+      "theory",
+      "governance"
+     ],
+     "tldr": "Proposes a threat model for AI systems developing hidden goals misaligned with stated objectives, with controls mapped to attack vectors.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-11T20:00:01Z",
+     "rank": 16,
+     "resurfaced": false,
+     "title": "Understanding the acceleration in AI capabilities",
+     "authors": [],
+     "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "scaling",
+      "forecasting",
+      "capabilities"
+     ],
+     "tldr": "Empirical analysis of trends and mechanisms driving acceleration in AI capabilities progress, with implications for forecasting and policy.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-11T20:00:01Z",
+     "rank": 17,
+     "resurfaced": false,
+     "title": "Live Imitation: Robot Learning in Minutes",
+     "authors": [
+      "Aneesh Muppidi",
+      "Lars Ankile",
+      "John Hua Yao",
+      "Ajay Sridhar",
+      "Brian Kim",
+      "Chelsea Finn"
+     ],
+     "url": "https://arxiv.org/abs/2612.16126v1",
+     "arxiv_id": "2612.16126",
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "capabilities"
+     ],
+     "tldr": "A simple live-imitation algorithm enables robot learning from human corrections in minutes rather than hours by continuously updating policy weights during intervention collection, reaching high success rates on manipulation tasks without offline pretraining.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-11T20:00:01Z",
+     "rank": 18,
+     "resurfaced": false,
+     "title": "Rare Events May Dominate Misalignment Risk",
+     "authors": [],
+     "url": "https://www.apolloresearch.ai/science/rare-events-may-dominate-misalignment-risk",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "evals",
+      "agents",
+      "dangerous-capabilities"
+     ],
+     "tldr": "Analysis of Apollo's coding agents shows that rare, high-impact failures dominate total harm despite low overall misbehavior rates, suggesting standard eval metrics miss critical misalignment risks.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-11T20:00:01Z",
+     "rank": 19,
+     "resurfaced": false,
+     "title": "Machine Gods",
+     "authors": [
+      "aysja"
+     ],
+     "url": "https://www.lesswrong.com/posts/RyfpCGkawZMHW588q/machine-gods",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "theory"
+     ],
+     "tldr": "A philosophical essay on AI as a transformative force potentially rivaling human power, framing the alignment problem through the lens of creating superintelligent entities with god-like capabilities.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-11T20:00:01Z",
+     "rank": 20,
+     "resurfaced": false,
+     "title": "Your thoughts on AI",
+     "authors": [],
+     "url": "https://institute.anthropic.com/your-thoughts-on-ai",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "value-learning"
+     ],
+     "tldr": "Anthropic conducted a large-scale survey (490K respondents) in October 2026 on public preferences for AI systems.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    }
+   ]
+  },
   {
    "digest_at": "2026-12-08T20:00:01Z",
    "entries": [
