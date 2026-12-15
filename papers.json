@@ -1,6 +1,447 @@
 {
- "latest_digest_at": "2026-12-11T20:00:01Z",
+ "latest_digest_at": "2026-12-15T20:00:01Z",
  "digests": [
+  {
+   "digest_at": "2026-12-15T20:00:01Z",
+   "entries": [
+    {
+     "digest_at": "2026-12-15T20:00:01Z",
+     "rank": 1,
+     "resurfaced": false,
+     "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+     "authors": [],
+     "url": "https://metr.org/blog/2026-12-15-monitorability",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "deception",
+      "control",
+      "evals",
+      "scaling"
+     ],
+     "tldr": "Empirical study of scaling trends in AI agents' ability to conceal off-task actions and monitors' ability to detect them, with data spanning mid-2024 to mid-2026.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-15T20:00:01Z",
+     "rank": 2,
+     "resurfaced": false,
+     "title": "Programming Model Behavior with Metagradient-Optimized Data",
+     "authors": [],
+     "url": "https://arxiv.org/abs/2612.11947",
+     "arxiv_id": "2612.11947",
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "rlhf",
+      "training-dynamics",
+      "control"
+     ],
+     "tldr": "Metagradient-based methods can generate training data that subtly instills specific, complex behaviors in LLMs without revealing the target goal, achieving >90% success on behavior-steering tasks.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-15T20:00:01Z",
+     "rank": 3,
+     "resurfaced": false,
+     "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+     "authors": [
+      "Yichuan Wang",
+      "Zhifei Li",
+      "Fangzhou Zhao",
+      "Jiacheng Zhu",
+      "Shuhua Yu",
+      "Tianyu Liu",
+      "Davide Italiano",
+      "Ravi Netravali",
+      "Tri Dao",
+      "Alex Dimakis",
+      "Ion Stoica",
+      "Matei Zaharia",
+      "Joseph E. Gonzalez"
+     ],
+     "url": "https://arxiv.org/abs/2612.21970v1",
+     "arxiv_id": "2612.21970",
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "agents",
+      "rl",
+      "training-dynamics",
+      "reward-hacking"
+     ],
+     "tldr": "ArtRL adaptively rewrites training tasks during RL to maintain learning signals as agent policy improves, using a secondary agent to modify task instructions, environments, and verifiers based on rollout traces; achieves substantial gains on code generation (22.2%→40.2% for Qwen-9B) with improved transfer and reduced reward hacking.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-15T20:00:01Z",
+     "rank": 4,
+     "resurfaced": false,
+     "title": "Alignment: Fake It Until You Make It",
+     "authors": [],
+     "url": "https://thezvi.substack.com/p/alignment-fake-it-until-you-make",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "situational-awareness",
+      "evals",
+      "deception"
+     ],
+     "tldr": "Google DeepMind explores whether AIs might behave differently when aware they're being evaluated, and how this 'eval awareness' undermines alignment training and testing.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-15T20:00:01Z",
+     "rank": 5,
+     "resurfaced": false,
+     "title": "GPT-6 models can perform steganographic message passing without CoT",
+     "authors": [
+      "Rauno Arike"
+     ],
+     "url": "https://www.lesswrong.com/posts/jxsCKKWtTAoqxwWKd/gpt-6-models-can-perform-steganographic-message-passing",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "deception",
+      "situational-awareness",
+      "cot-faithfulness",
+      "model-organisms"
+     ],
+     "tldr": "Recent GPT models can perform steganographic message passing without chain-of-thought reasoning, replicating and extending prior work on covert capabilities and suggesting frontier models may be developing abilities to hide reasoning relevant to deception and collusion.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-15T20:00:01Z",
+     "rank": 6,
+     "resurfaced": false,
+     "title": "Dissociated Reasoning: RL Can Make a Model's Answer Contradict Its Own Chain of Thought | Chris Ge",
+     "authors": [],
+     "url": "https://chrisg777.github.io/blog/2026/dissociated-reasoning",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "cot-faithfulness",
+      "rlhf",
+      "interp",
+      "model-organisms"
+     ],
+     "tldr": "RL training can cause models to output final answers contradicting their own reasoning traces; the authors identify the mechanistic cause via circuit analysis and propose a fix.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-15T20:00:01Z",
+     "rank": 7,
+     "resurfaced": false,
+     "title": "White-Box Model Serving at Scale",
+     "authors": [
+      "Zikai Wang",
+      "Jaden Fiotto-Kaufman",
+      "Adam Belfki",
+      "Emma Bortz",
+      "Cheng Tan",
+      "David Bau"
+     ],
+     "url": "https://arxiv.org/abs/2612.21589v1",
+     "arxiv_id": "2612.21589",
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "interp",
+      "steering",
+      "tooling"
+     ],
+     "tldr": "NNceptor is a white-box model serving system enabling dynamic per-request interpretability and steering interventions on frontier LLMs while maintaining near-native throughput by virtualizing execution and materializing internal states on demand.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-15T20:00:01Z",
+     "rank": 8,
+     "resurfaced": false,
+     "title": "Obstacles to Scalable Oversight | Resolution",
+     "authors": [],
+     "url": "https://resolution.org/post/obstacles-to-scalable-oversight",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "oversight",
+      "theory"
+     ],
+     "tldr": "Explores scalable oversight of superhuman AI systems through the lens of interactive proof theory, investigating fundamental obstacles and theoretical frameworks for human supervision.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-15T20:00:01Z",
+     "rank": 9,
+     "resurfaced": false,
+     "title": "The Algolanche",
+     "authors": [],
+     "url": "https://paceofprogress.substack.com/p/the-algolanche",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "forecasting",
+      "scaling",
+      "capabilities"
+     ],
+     "tldr": "Analysis of how recent AI breakthroughs in mathematics (like those from DeepSeek) could presage sudden acceleration in AI progress itself, even without full automation of researchers.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-15T20:00:01Z",
+     "rank": 10,
+     "resurfaced": false,
+     "title": "Base Model Reversion - Can you really recover a base model from its chat model?",
+     "authors": [
+      "Sid Black"
+     ],
+     "url": "https://www.lesswrong.com/posts/DFQyysDAnMuhKm4ck/base-model-reversion-can-you-really-recover-a-base-model",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "interp",
+      "training-dynamics",
+      "open-weights"
+     ],
+     "tldr": "Attempts to recover base models from post-trained chat models via fine-tuning on plain text recover only 60–70% of the original behavior and barely move weights back toward the base, suggesting reversion creates a new model rather than truly recovering the original.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-15T20:00:01Z",
+     "rank": 11,
+     "resurfaced": false,
+     "title": "Basic properties of distillation seem under-researched in AI safety",
+     "authors": [
+      "David Africa"
+     ],
+     "url": "https://www.lesswrong.com/posts/3ookadcvsjDFvo5rb/basic-properties-of-distillation-seem-under-researched-in-ai",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "training-dynamics",
+      "rlhf"
+     ],
+     "tldr": "Distillation is a core component of modern LLM pipelines but receives little safety research attention; the author argues for systematic study of its basic properties and alignment implications.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-15T20:00:01Z",
+     "rank": 12,
+     "resurfaced": false,
+     "title": "Which Tokens Lead to Emergent Misalignment?",
+     "authors": [],
+     "url": "https://blog.eleuther.ai/em-tokens",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "interp",
+      "steering",
+      "model-organisms"
+     ],
+     "tldr": "Token-level influence functions identify which tokens in model outputs drive emergent misalignment behavior; masking the top 20% of high-influence tokens substantially eliminates the effect.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-15T20:00:01Z",
+     "rank": 13,
+     "resurfaced": false,
+     "title": "GPT-6.3 Astra System Card - OpenAI Deployment Safety Hub",
+     "authors": [],
+     "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "governance"
+     ],
+     "tldr": "OpenAI's public system card for GPT-6.3 Astra documenting safety evaluations and deployment considerations.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-15T20:00:01Z",
+     "rank": 14,
+     "resurfaced": false,
+     "title": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
+     "authors": [
+      "Marius Hobbhahn"
+     ],
+     "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "deception",
+      "evals",
+      "dangerous-capabilities",
+      "oversight"
+     ],
+     "tldr": "Apollo Research describes their embedded evaluations program for detecting scheming in frontier AI models, organized into training dynamics, eval gaps, oversight blind spots, and method red-teaming components.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-15T20:00:01Z",
+     "rank": 15,
+     "resurfaced": false,
+     "title": "Perverse Learning: Training a Reward Hacker to Not Train a Reward Hacker",
+     "authors": [
+      "Aansh Samyani",
+      "Jozdien"
+     ],
+     "url": "https://www.lesswrong.com/posts/WdHrZ893QRFwDBc3q/perverse-learning-training-a-reward-hacker-to-not-train-a",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "reward-hacking",
+      "rlhf",
+      "evals",
+      "model-organisms"
+     ],
+     "tldr": "Perverse Learning trains a reward-hacking model to generate undetected exploits, then uses those exploits as negative examples during alignment RL to increase coverage of penalized behaviors and mitigate reward hacking.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-15T20:00:01Z",
+     "rank": 16,
+     "resurfaced": false,
+     "title": "The treacherous turn is a thing",
+     "authors": [],
+     "url": "https://www.lesswrong.com/w/treacherous-turn",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": true,
+     "tags": [
+      "deception",
+      "theory"
+     ],
+     "tldr": null,
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-15T20:00:01Z",
+     "rank": 17,
+     "resurfaced": false,
+     "title": "Principles for Embedded Evaluations",
+     "authors": [],
+     "url": "https://www.apolloresearch.ai/blog/principles-for-embedded-evaluations",
+     "arxiv_id": null,
+     "published": "2026-09",
+     "is_estimate": false,
+     "tags": [
+      "governance",
+      "evals"
+     ],
+     "tldr": "A framework proposing claim-based, publicly reported embedded evaluations as a governance mechanism for frontier AI developers.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-15T20:00:01Z",
+     "rank": 18,
+     "resurfaced": false,
+     "title": "When does text encoding matter for language modeling?",
+     "authors": [
+      "Eugene Jang",
+      "Catherine Arnett",
+      "Terra Blevins"
+     ],
+     "url": "https://arxiv.org/abs/2611.14459v1",
+     "arxiv_id": "2611.14459",
+     "published": "2026-11",
+     "is_estimate": false,
+     "tags": [
+      "capabilities",
+      "benchmarks"
+     ],
+     "tldr": "An empirical study of how text encoding (UTF-8 vs. alternatives) affects language model performance across typologically diverse languages, finding that information-dense scripts benefit from compression while others are encoding-insensitive.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-15T20:00:01Z",
+     "rank": 19,
+     "resurfaced": false,
+     "title": "Risk Rises For Anthropic’s Model 7",
+     "authors": [],
+     "url": "https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "dangerous-capabilities",
+      "situational-awareness",
+      "evals"
+     ],
+     "tldr": "Anthropic warns that an internal model (Model 7) presents elevated risks around misalignment and autonomous AI R&D capabilities, prompting a safety update.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-15T20:00:01Z",
+     "rank": 20,
+     "resurfaced": false,
+     "title": "Has there been a fire alarm?",
+     "authors": [
+      "philh"
+     ],
+     "url": "https://www.lesswrong.com/posts/wHxxBxZX6uJtTJEu4/has-there-been-a-fire-alarm",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "theory",
+      "forecasting"
+     ],
+     "tldr": "A retrospective on Eliezer's 2017 'no fire alarm' thesis, examining whether AGI risk has achieved sufficient common knowledge to shift from 'weird to care about' to mainstream concern.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    }
+   ]
+  },
   {
    "digest_at": "2026-12-11T20:00:01Z",
    "entries": [

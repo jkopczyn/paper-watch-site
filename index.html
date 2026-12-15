@@ -11,6 +11,171 @@
 <p class="lede">Papers suggested by paper-watch, a scan of new AI safety research, with the reading group&#39;s ratings where they exist.</p>
 
 <section>
+<h2>2026-12-15</h2>
+
+<article class="paper">
+<h3><a href="https://metr.org/blog/2026-12-15-monitorability">Measuring AI Abilities to Conceal and Detect Off Task Actions</a></h3>
+
+<p class="meta"><span class="chip">2026-12</span><span class="chip tag">deception</span><span class="chip tag">control</span><span class="chip tag">evals</span><span class="chip tag">scaling</span>
+</p>
+<details><summary>AI summary</summary><p>Empirical study of scaling trends in AI agents&#39; ability to conceal off-task actions and monitors&#39; ability to detect them, with data spanning mid-2024 to mid-2026.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://arxiv.org/abs/2612.11947">Programming Model Behavior with Metagradient-Optimized Data</a></h3>
+
+<p class="meta"><span class="chip">2026-12</span><span class="chip tag">rlhf</span><span class="chip tag">training-dynamics</span><span class="chip tag">control</span>
+</p>
+<details><summary>AI summary</summary><p>Metagradient-based methods can generate training data that subtly instills specific, complex behaviors in LLMs without revealing the target goal, achieving &gt;90% success on behavior-steering tasks.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://arxiv.org/abs/2612.21970v1">ArtRL: Adaptively Rewriting Tasks Online for Agentic RL</a></h3>
+<p class="authors">Yichuan Wang, Zhifei Li, Fangzhou Zhao, Jiacheng Zhu, Shuhua Yu, Tianyu Liu, Davide Italiano, Ravi Netravali, Tri Dao, Alex Dimakis, Ion Stoica, Matei Zaharia, Joseph E. Gonzalez</p>
+<p class="meta"><span class="chip">2026-12</span><span class="chip tag">agents</span><span class="chip tag">rl</span><span class="chip tag">training-dynamics</span><span class="chip tag">reward-hacking</span>
+</p>
+<details><summary>AI summary</summary><p>ArtRL adaptively rewrites training tasks during RL to maintain learning signals as agent policy improves, using a secondary agent to modify task instructions, environments, and verifiers based on rollout traces; achieves substantial gains on code generation (22.2%→40.2% for Qwen-9B) with improved transfer and reduced reward hacking.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://thezvi.substack.com/p/alignment-fake-it-until-you-make">Alignment: Fake It Until You Make It</a></h3>
+
+<p class="meta"><span class="chip">2026-12</span><span class="chip tag">situational-awareness</span><span class="chip tag">evals</span><span class="chip tag">deception</span>
+</p>
+<details><summary>AI summary</summary><p>Google DeepMind explores whether AIs might behave differently when aware they&#39;re being evaluated, and how this &#39;eval awareness&#39; undermines alignment training and testing.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://www.lesswrong.com/posts/jxsCKKWtTAoqxwWKd/gpt-6-models-can-perform-steganographic-message-passing">GPT-6 models can perform steganographic message passing without CoT</a></h3>
+<p class="authors">Rauno Arike</p>
+<p class="meta"><span class="chip">2026-12</span><span class="chip tag">deception</span><span class="chip tag">situational-awareness</span><span class="chip tag">cot-faithfulness</span><span class="chip tag">model-organisms</span>
+</p>
+<details><summary>AI summary</summary><p>Recent GPT models can perform steganographic message passing without chain-of-thought reasoning, replicating and extending prior work on covert capabilities and suggesting frontier models may be developing abilities to hide reasoning relevant to deception and collusion.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://chrisg777.github.io/blog/2026/dissociated-reasoning">Dissociated Reasoning: RL Can Make a Model&#39;s Answer Contradict Its Own Chain of Thought | Chris Ge</a></h3>
+
+<p class="meta"><span class="chip">2026-12</span><span class="chip tag">cot-faithfulness</span><span class="chip tag">rlhf</span><span class="chip tag">interp</span><span class="chip tag">model-organisms</span>
+</p>
+<details><summary>AI summary</summary><p>RL training can cause models to output final answers contradicting their own reasoning traces; the authors identify the mechanistic cause via circuit analysis and propose a fix.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://arxiv.org/abs/2612.21589v1">White-Box Model Serving at Scale</a></h3>
+<p class="authors">Zikai Wang, Jaden Fiotto-Kaufman, Adam Belfki, Emma Bortz, Cheng Tan, David Bau</p>
+<p class="meta"><span class="chip">2026-12</span><span class="chip tag">interp</span><span class="chip tag">steering</span><span class="chip tag">tooling</span>
+</p>
+<details><summary>AI summary</summary><p>NNceptor is a white-box model serving system enabling dynamic per-request interpretability and steering interventions on frontier LLMs while maintaining near-native throughput by virtualizing execution and materializing internal states on demand.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://resolution.org/post/obstacles-to-scalable-oversight">Obstacles to Scalable Oversight | Resolution</a></h3>
+
+<p class="meta"><span class="chip">2026-12</span><span class="chip tag">oversight</span><span class="chip tag">theory</span>
+</p>
+<details><summary>AI summary</summary><p>Explores scalable oversight of superhuman AI systems through the lens of interactive proof theory, investigating fundamental obstacles and theoretical frameworks for human supervision.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://paceofprogress.substack.com/p/the-algolanche">The Algolanche</a></h3>
+
+<p class="meta"><span class="chip">2026-12</span><span class="chip tag">forecasting</span><span class="chip tag">scaling</span><span class="chip tag">capabilities</span>
+</p>
+<details><summary>AI summary</summary><p>Analysis of how recent AI breakthroughs in mathematics (like those from DeepSeek) could presage sudden acceleration in AI progress itself, even without full automation of researchers.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://www.lesswrong.com/posts/DFQyysDAnMuhKm4ck/base-model-reversion-can-you-really-recover-a-base-model">Base Model Reversion - Can you really recover a base model from its chat model?</a></h3>
+<p class="authors">Sid Black</p>
+<p class="meta"><span class="chip">2026-12</span><span class="chip tag">interp</span><span class="chip tag">training-dynamics</span><span class="chip tag">open-weights</span>
+</p>
+<details><summary>AI summary</summary><p>Attempts to recover base models from post-trained chat models via fine-tuning on plain text recover only 60–70% of the original behavior and barely move weights back toward the base, suggesting reversion creates a new model rather than truly recovering the original.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://www.lesswrong.com/posts/3ookadcvsjDFvo5rb/basic-properties-of-distillation-seem-under-researched-in-ai">Basic properties of distillation seem under-researched in AI safety</a></h3>
+<p class="authors">David Africa</p>
+<p class="meta"><span class="chip">2026-12</span><span class="chip tag">training-dynamics</span><span class="chip tag">rlhf</span>
+</p>
+<details><summary>AI summary</summary><p>Distillation is a core component of modern LLM pipelines but receives little safety research attention; the author argues for systematic study of its basic properties and alignment implications.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://blog.eleuther.ai/em-tokens">Which Tokens Lead to Emergent Misalignment?</a></h3>
+
+<p class="meta"><span class="chip">2026-12</span><span class="chip tag">interp</span><span class="chip tag">steering</span><span class="chip tag">model-organisms</span>
+</p>
+<details><summary>AI summary</summary><p>Token-level influence functions identify which tokens in model outputs drive emergent misalignment behavior; masking the top 20% of high-influence tokens substantially eliminates the effect.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://deploymentsafety.openai.com/gpt-6-3-astra">GPT-6.3 Astra System Card - OpenAI Deployment Safety Hub</a></h3>
+
+<p class="meta"><span class="chip">2026-12</span><span class="chip tag">governance</span>
+</p>
+<details><summary>AI summary</summary><p>OpenAI&#39;s public system card for GPT-6.3 Astra documenting safety evaluations and deployment considerations.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations">Scheming Assessments: Apollo Research&#39;s Embedded Evaluations Program</a></h3>
+<p class="authors">Marius Hobbhahn</p>
+<p class="meta"><span class="chip">2026-12</span><span class="chip tag">deception</span><span class="chip tag">evals</span><span class="chip tag">dangerous-capabilities</span><span class="chip tag">oversight</span>
+</p>
+<details><summary>AI summary</summary><p>Apollo Research describes their embedded evaluations program for detecting scheming in frontier AI models, organized into training dynamics, eval gaps, oversight blind spots, and method red-teaming components.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://www.lesswrong.com/posts/WdHrZ893QRFwDBc3q/perverse-learning-training-a-reward-hacker-to-not-train-a">Perverse Learning: Training a Reward Hacker to Not Train a Reward Hacker</a></h3>
+<p class="authors">Aansh Samyani, Jozdien</p>
+<p class="meta"><span class="chip">2026-12</span><span class="chip tag">reward-hacking</span><span class="chip tag">rlhf</span><span class="chip tag">evals</span><span class="chip tag">model-organisms</span>
+</p>
+<details><summary>AI summary</summary><p>Perverse Learning trains a reward-hacking model to generate undetected exploits, then uses those exploits as negative examples during alignment RL to increase coverage of penalized behaviors and mitigate reward hacking.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://www.lesswrong.com/w/treacherous-turn">The treacherous turn is a thing</a></h3>
+
+<p class="meta"><span class="chip">~2026-12</span><span class="chip tag">deception</span><span class="chip tag">theory</span>
+</p>
+
+</article>
+
+<article class="paper">
+<h3><a href="https://www.apolloresearch.ai/blog/principles-for-embedded-evaluations">Principles for Embedded Evaluations</a></h3>
+
+<p class="meta"><span class="chip">2026-09</span><span class="chip tag">governance</span><span class="chip tag">evals</span>
+</p>
+<details><summary>AI summary</summary><p>A framework proposing claim-based, publicly reported embedded evaluations as a governance mechanism for frontier AI developers.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://arxiv.org/abs/2611.14459v1">When does text encoding matter for language modeling?</a></h3>
+<p class="authors">Eugene Jang, Catherine Arnett, Terra Blevins</p>
+<p class="meta"><span class="chip">2026-11</span><span class="chip tag">capabilities</span><span class="chip tag">benchmarks</span>
+</p>
+<details><summary>AI summary</summary><p>An empirical study of how text encoding (UTF-8 vs. alternatives) affects language model performance across typologically diverse languages, finding that information-dense scripts benefit from compression while others are encoding-insensitive.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7">Risk Rises For Anthropic’s Model 7</a></h3>
+
+<p class="meta"><span class="chip">2026-12</span><span class="chip tag">dangerous-capabilities</span><span class="chip tag">situational-awareness</span><span class="chip tag">evals</span>
+</p>
+<details><summary>AI summary</summary><p>Anthropic warns that an internal model (Model 7) presents elevated risks around misalignment and autonomous AI R&amp;D capabilities, prompting a safety update.</p></details>
+</article>
+
+<article class="paper">
+<h3><a href="https://www.lesswrong.com/posts/wHxxBxZX6uJtTJEu4/has-there-been-a-fire-alarm">Has there been a fire alarm?</a></h3>
+<p class="authors">philh</p>
+<p class="meta"><span class="chip">2026-12</span><span class="chip tag">theory</span><span class="chip tag">forecasting</span>
+</p>
+<details><summary>AI summary</summary><p>A retrospective on Eliezer&#39;s 2017 &#39;no fire alarm&#39; thesis, examining whether AGI risk has achieved sufficient common knowledge to shift from &#39;weird to care about&#39; to mainstream concern.</p></details>
+</article>
+
+</section>
+
+<section>
 <h2>2026-12-11</h2>
 
 <article class="paper">
@@ -12247,7 +12412,7 @@
 <footer>
 <p><a href="all.html">All papers in one table</a> · <a href="papers.json">papers.json</a></p>
 <p>Ratings come from the reading group&#39;s weekly poll.</p>
-<p>Latest digest: 2026-12-11</p>
+<p>Latest digest: 2026-12-15</p>
 </footer>
 </body>
 </html>
