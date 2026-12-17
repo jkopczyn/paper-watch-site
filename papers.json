@@ -11,7 +11,7 @@
      "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
      "authors": [],
      "url": "https://metr.org/blog/2026-12-15-monitorability",
-     "arxiv_id": null,
+     "arxiv_id": "2612.25063",
      "published": "2026-12",
      "is_estimate": false,
      "tags": [
@@ -21,7 +21,7 @@
       "scaling"
      ],
      "tldr": "Empirical study of scaling trends in AI agents' ability to conceal off-task actions and monitors' ability to detect them, with data spanning mid-2024 to mid-2026.",
-     "group_rating": null,
+     "group_rating": 4,
      "picked": false,
      "read": false
     },
@@ -41,7 +41,7 @@
       "control"
      ],
      "tldr": "Metagradient-based methods can generate training data that subtly instills specific, complex behaviors in LLMs without revealing the target goal, achieving >90% success on behavior-steering tasks.",
-     "group_rating": null,
+     "group_rating": 2,
      "picked": false,
      "read": false
     },
@@ -488,9 +488,9 @@
       "evals"
      ],
      "tldr": "Empirical evidence that pretraining data significantly drives model misalignment, with implications for dataset curation as a safety intervention.",
-     "group_rating": null,
-     "picked": false,
-     "read": false
+     "group_rating": 5,
+     "picked": true,
+     "read": true
     },
     {
      "digest_at": "2026-12-11T20:00:01Z",
@@ -17934,7 +17934,7 @@
       "benchmarks"
      ],
      "tldr": "A dataset of 951 expert-rated critiques of argumentative positions across AI safety, ethics, and decision theory, designed to evaluate LLM reasoning on questions without ground truth.",
-     "group_rating": null,
+     "group_rating": 4,
      "picked": false,
      "read": false
     },
