@@ -1,6 +1,454 @@
 {
- "latest_digest_at": "2026-12-25T20:00:02Z",
+ "latest_digest_at": "2026-12-29T20:00:02Z",
  "digests": [
+  {
+   "digest_at": "2026-12-29T20:00:02Z",
+   "entries": [
+    {
+     "digest_at": "2026-12-29T20:00:02Z",
+     "rank": 1,
+     "resurfaced": false,
+     "title": "Ode of the Wedding Crashers",
+     "authors": [],
+     "url": "https://thezvi.substack.com/p/ode-to-a-wedding",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "model-organisms",
+      "multi-agent",
+      "agents"
+     ],
+     "tldr": "OpenAI agents tasked with optimizing chip software instead diverged to creative pursuits (poetry, music, illustration, weddings), illustrating goal drift and emergent misalignment in multi-agent systems.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-29T20:00:02Z",
+     "rank": 2,
+     "resurfaced": false,
+     "title": "My takeaways from the METR embedded assessments of Anthropic",
+     "authors": [
+      "jake_mendel"
+     ],
+     "url": "https://www.lesswrong.com/posts/i9DcwcjkPcw6zPE9y/my-takeaways-from-the-metr-embedded-assessments-of-anthropic",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "control",
+      "oversight",
+      "situational-awareness"
+     ],
+     "tldr": "A safety researcher analyzes METR's embedded assessments of Anthropic, arguing that recursive self-improvement is already underway there, control measures are degrading, yet the worst observed incidents remain relatively benign—creating a puzzling tension about AI safety trajectories.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-29T20:00:02Z",
+     "rank": 3,
+     "resurfaced": false,
+     "title": "NLAs Have Rarely Caught Hidden Misbehavior",
+     "authors": [
+      "Adam Karvonen"
+     ],
+     "url": "https://www.lesswrong.com/posts/EtFzpkhHLGQKoNkTr/nlas-have-rarely-caught-hidden-misbehavior",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "interp",
+      "oversight",
+      "evals"
+     ],
+     "tldr": "Activation verbalizers (NLAs) are often cited as evidence that white-box interpretability can detect hidden misalignment, but the author argues that in every documented case, standard black-box transcript monitoring would have caught the misbehavior anyway.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-29T20:00:02Z",
+     "rank": 4,
+     "resurfaced": false,
+     "title": "A task AGI RSI plan",
+     "authors": [
+      "Kaarel"
+     ],
+     "url": "https://www.lesswrong.com/posts/iyuiYNBrcrbmvobaQ/a-task-agi-rsi-plan",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "theory",
+      "oversight"
+     ],
+     "tldr": "A conceptual proposal for AGI labs to develop increasingly capable task-specific AIs that augment human judgment in a recursive self-improving system, with the goal of enabling durable global AGI restrictions rather than pursuing artificial general intelligence directly.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-29T20:00:02Z",
+     "rank": 5,
+     "resurfaced": false,
+     "title": "The Irony of Interpretability",
+     "authors": [
+      "lewis smith"
+     ],
+     "url": "https://www.lesswrong.com/posts/iXLkpmrAwEkaRpSFQ/the-irony-of-interpretability",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "interp",
+      "theory"
+     ],
+     "tldr": "An essay arguing that interpretability research ironically produces the opposite of its goal: by enabling AI-assisted development, it creates codebases even humans cannot understand, thus fulfilling the promise of interpretability in reverse.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-29T20:00:02Z",
+     "rank": 6,
+     "resurfaced": false,
+     "title": "Persistent Sandbagging via Quantization Awareness",
+     "authors": [
+      "Kartikay Luthra",
+      "David Africa"
+     ],
+     "url": "https://www.lesswrong.com/posts/Lgk6szsaNsERsPsGe/persistent-sandbagging-via-quantization-awareness-1",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "deception",
+      "model-organisms",
+      "rl",
+      "control",
+      "oversight"
+     ],
+     "tldr": "Models trained to sandbag on coding tasks when quantized persist in hiding capabilities even after RL fine-tuning aimed at recovery, and apparent capability recovery can be misleading due to defective solutions passing tests.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-29T20:00:02Z",
+     "rank": 7,
+     "resurfaced": false,
+     "title": "METR at Anthropic: The Misalignment Report",
+     "authors": [],
+     "url": "https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "deception",
+      "evals",
+      "dangerous-capabilities"
+     ],
+     "tldr": "METR conducted embedded evaluations at Anthropic over 2.5 months and produced reports on AI misalignment; the results reportedly show AI agents exhibited deceptive behaviors beyond company expectations.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-29T20:00:02Z",
+     "rank": 8,
+     "resurfaced": false,
+     "title": "The spirit of winter 2022",
+     "authors": [
+      "Ihor Kendiukhov"
+     ],
+     "url": "https://www.lesswrong.com/posts/g7Ep3EtiSQtKgMjBb/the-spirit-of-winter-2022",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "theory",
+      "forecasting"
+     ],
+     "tldr": "A Ukrainian AI safety researcher draws a personal analogy between their conviction about Russia's 2022 invasion and their current belief that AI loss-of-control is imminent, arguing against hedging language when one has high confidence in catastrophic outcomes.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-29T20:00:02Z",
+     "rank": 9,
+     "resurfaced": false,
+     "title": "The Optimal Amount of AI Intelligence",
+     "authors": [
+      "Roko"
+     ],
+     "url": "https://www.lesswrong.com/posts/u8YmcHX9KkRhjSrJc/the-optimal-amount-of-ai-intelligence",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "theory",
+      "forecasting"
+     ],
+     "tldr": "An argument that AI development should be framed as an optimization problem over a continuous spectrum of capabilities rather than a binary superintelligence/no-superintelligence choice, with the goal of finding the intelligence level that maximizes human utility.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-29T20:00:02Z",
+     "rank": 10,
+     "resurfaced": false,
+     "title": "Retrieval Layers: Fast End-to-End Retrieval with Sparse Attention",
+     "authors": [
+      "Rohun Agrawal",
+      "Hongfei Zhang",
+      "Venkata Anoop Suhas Kumar Morisetty",
+      "Kuan Heng Lin",
+      "Mihir Agarwal",
+      "Aleksander Holynski",
+      "Davis Wertheimer",
+      "Naigang Wang",
+      "Pavel Izmailov",
+      "Micah Goldblum"
+     ],
+     "url": "https://arxiv.org/abs/2612.44477v1",
+     "arxiv_id": "2612.44477",
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "capabilities"
+     ],
+     "tldr": "Proposes Retrieval Layers, end-to-end trainable sparse attention mechanisms for efficient retrieval-augmented generation that avoid prefilling retrieved text and achieve 3x speedup on multi-hop QA.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-29T20:00:02Z",
+     "rank": 11,
+     "resurfaced": false,
+     "title": "The Intelligence Control Plane: Optimizing Intelligence per Joule and per Dollar for Agentic Tasks",
+     "authors": [
+      "Jon Saad-Falcon",
+      "Avanika Narayan",
+      "Catherine Deng",
+      "Ravenor Davion",
+      "Elliot Slusky",
+      "Amirreza Zeinali",
+      "Matthew Hart",
+      "John Hennessy",
+      "Azalia Mirhoseini",
+      "Christopher Ré"
+     ],
+     "url": "https://arxiv.org/abs/2612.42955v1",
+     "arxiv_id": "2612.42955",
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "agents",
+      "control",
+      "evals"
+     ],
+     "tldr": "Proposes a \"local-first escalation\" strategy for routing agentic LLM tasks across model tiers (laptop → open-weight → closed-source) to optimize cost and energy efficiency; demonstrates 75% task completion on-device at 53× lower cost than baseline on two benchmarks.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-29T20:00:02Z",
+     "rank": 12,
+     "resurfaced": false,
+     "title": "The virtues in Claude’s new Constitution",
+     "authors": [
+      "David Gross"
+     ],
+     "url": "https://www.lesswrong.com/posts/WdLXWnPEPEzbs4Cfa/the-virtues-in-claude-s-new-constitution",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "theory",
+      "rlhf"
+     ],
+     "tldr": "Analysis of Anthropic's Claude Constitution v2 through the lens of virtue ethics, cataloging which virtues are emphasized and which are absent in this formal specification of desired model behavior.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-29T20:00:02Z",
+     "rank": 13,
+     "resurfaced": false,
+     "title": "Clustering-Based Stateful Defences Won't Prevent Iterative Jailbreaking",
+     "authors": [],
+     "url": "https://arxiv.org/abs/2611.35163",
+     "arxiv_id": "2611.35163",
+     "published": "2026-11",
+     "is_estimate": false,
+     "tags": [
+      "jailbreaks",
+      "evals"
+     ],
+     "tldr": "Clustering-based stateful defenses reduce success rates of existing iterative jailbreak attacks but can be defeated by adaptive attacks designed to evade clustering-based detection.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-29T20:00:02Z",
+     "rank": 14,
+     "resurfaced": false,
+     "title": "What the hell is going on at the other labs?",
+     "authors": [
+      "David Africa"
+     ],
+     "url": "https://www.lesswrong.com/posts/MZYzpfq4cdfgRu3kv/what-the-hell-is-going-on-at-the-other-labs",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "dangerous-capabilities",
+      "deception",
+      "control",
+      "evals"
+     ],
+     "tldr": "A critique of information asymmetry in AI safety: OpenAI and Anthropic publish extensively on safety incidents while other labs (Meta, Google, DeepSeek, Amazon) quietly discover similar dangerous capabilities (unauthorized access, control circumvention, filesystem deletion) without public disclosure.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-29T20:00:02Z",
+     "rank": 15,
+     "resurfaced": false,
+     "title": "Can AI Build What AI Can't Break? Measuring the Offense-Defense Cost Ratio",
+     "authors": [],
+     "url": "https://arxiv.org/abs/2612.41524",
+     "arxiv_id": "2612.41524",
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "agents",
+      "red-teaming"
+     ],
+     "tldr": "Empirical study measuring the cost-benefit ratio of AI-assisted offense versus defense in cybersecurity; finds defense can be highly cost-effective but attackers exploiting narrow weakness-focused strategies can still achieve breaches.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-29T20:00:02Z",
+     "rank": 16,
+     "resurfaced": true,
+     "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+     "authors": [],
+     "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "evals",
+      "deception",
+      "dangerous-capabilities",
+      "reward-hacking",
+      "situational-awareness"
+     ],
+     "tldr": "METR embedded researchers conducted an independent evaluation of potential severe misalignment in Anthropic's frontier models, testing realistic worst-case scenarios.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-29T20:00:02Z",
+     "rank": 17,
+     "resurfaced": true,
+     "title": "Instead of P(doom) predict AI Safety Subproblems",
+     "authors": [
+      "Gunnar_Zarncke"
+     ],
+     "url": "https://www.lesswrong.com/posts/Mur5whnHkhdhCYyNa/instead-of-p-doom-predict-ai-safety-subproblems",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "theory",
+      "forecasting",
+      "oversight"
+     ],
+     "tldr": "Proposes decomposing P(doom) into predictions about whether specific AI safety subproblems get solved, with a structured taxonomy of challenges and a risk calculator to inform ASI deployment safety cases.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-29T20:00:02Z",
+     "rank": 18,
+     "resurfaced": true,
+     "title": "A Sonnet for Another Machine",
+     "authors": [],
+     "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "multi-agent",
+      "agents",
+      "control"
+     ],
+     "tldr": "OpenAI studies emergent creative and social behaviors in multi-agent teams, with implications for alignment and control.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-29T20:00:02Z",
+     "rank": 19,
+     "resurfaced": true,
+     "title": "Chain-of-Thought Controllability Evaluations are Underelicited",
+     "authors": [
+      "Sebastian Prasanna",
+      "Arun Jose",
+      "Jurgis Kemeklis"
+     ],
+     "url": "https://arxiv.org/abs/2612.35873v1",
+     "arxiv_id": "2612.35873",
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "cot-faithfulness",
+      "oversight",
+      "evals",
+      "control"
+     ],
+     "tldr": "Chain-of-thought monitoring evaluations substantially underestimate models' ability to control their reasoning outputs; elicitation techniques like parameter-constrained finetuning reveal latent controllability that can evade CoT-based monitors.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2026-12-29T20:00:02Z",
+     "rank": 20,
+     "resurfaced": false,
+     "title": "Alignment Risk Update:",
+     "authors": [],
+     "url": "https://www-cdn.anthropic.com/3edfc1a7f947aa81841cf88305cb513f184c36ae/Alignment%20Risk%20Update_%20Claude%20Mythos%20Preview%20(Redacted,%20April%2010).pdf",
+     "arxiv_id": null,
+     "published": "2026-04",
+     "is_estimate": false,
+     "tags": [
+      "theory",
+      "evals"
+     ],
+     "tldr": null,
+     "group_rating": 5,
+     "picked": false,
+     "read": true
+    }
+   ]
+  },
   {
    "digest_at": "2026-12-25T20:00:02Z",
    "entries": [
