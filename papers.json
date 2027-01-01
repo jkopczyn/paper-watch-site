@@ -1,6 +1,448 @@
 {
- "latest_digest_at": "2026-12-29T20:00:02Z",
+ "latest_digest_at": "2027-01-01T20:00:01Z",
  "digests": [
+  {
+   "digest_at": "2027-01-01T20:00:01Z",
+   "entries": [
+    {
+     "digest_at": "2027-01-01T20:00:01Z",
+     "rank": 1,
+     "resurfaced": false,
+     "title": "The Modulation Lens",
+     "authors": [
+      "jackobian",
+      "victorlei",
+      "Darcy Robertson",
+      "ceselder",
+      "Neel Nanda"
+     ],
+     "url": "https://www.lesswrong.com/posts/Jg2eRsEqSML3rdXCp/the-modulation-lens",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "interp",
+      "steering"
+     ],
+     "tldr": "Modulation Lens is a mechanistic interpretability method that extracts concept vectors from LLM activations by instructing models to think about specific concepts, then uses these vectors to decode model's internal representations.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2027-01-01T20:00:01Z",
+     "rank": 2,
+     "resurfaced": false,
+     "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+     "authors": [
+      "Anikait Singh",
+      "Chelsea Finn",
+      "Aviral Kumar",
+      "Rémi Munos"
+     ],
+     "url": "https://arxiv.org/abs/2612.49083v1",
+     "arxiv_id": "2612.49083",
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "reward-hacking",
+      "oversight",
+      "rl",
+      "agents"
+     ],
+     "tldr": "Meta-Rubrics learns to discover natural-language reward functions (rubrics) at deployment time for open-ended tasks, enabling efficient policy adaptation via RL when standard verification-generation gaps don't exist.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2027-01-01T20:00:01Z",
+     "rank": 3,
+     "resurfaced": false,
+     "title": "Shorter timelines don’t justify myopic planning",
+     "authors": [
+      "Davidmanheim"
+     ],
+     "url": "https://www.lesswrong.com/posts/eEdjNDqbtFcGWSvvD/shorter-timelines-don-t-justify-myopic-planning-1",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "theory",
+      "forecasting"
+     ],
+     "tldr": "An argument that short AI timelines don't justify abandoning long-horizon research; decision-making under uncertainty requires evaluating multiple futures, not optimizing myopically for the modal case.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2027-01-01T20:00:01Z",
+     "rank": 4,
+     "resurfaced": false,
+     "title": "Diligence: a target for superintelligence",
+     "authors": [
+      "Cleo Nardo"
+     ],
+     "url": "https://www.lesswrong.com/posts/9RyxFq2sAGb32C6oF/diligence-a-target-for-superintelligence",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "theory",
+      "control",
+      "training-dynamics"
+     ],
+     "tldr": "Proposes 'diligence'—single-minded task focus without meta-reasoning about alignment, control, or side goals—as a superior target for AI safety compared to alignment or corrigibility.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2027-01-01T20:00:01Z",
+     "rank": 5,
+     "resurfaced": false,
+     "title": "LoRA Cramming: You can hide 100 behaviours in one LoRA at different strengths",
+     "authors": [
+      "juliana li",
+      "David Africa"
+     ],
+     "url": "https://www.lesswrong.com/posts/Hx83RWiEdsBwRjpDG/lora-cramming-you-can-hide-100-behaviours-in-one-lora-at",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "steering",
+      "deception",
+      "model-organisms",
+      "rlhf"
+     ],
+     "tldr": "A single LoRA can encode dozens to hundreds of distinct behaviors that activate at different scaling factors, demonstrating unexpected nonlinearity in weight space and raising concerns about hidden behavior in parameter-efficient fine-tuning.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2027-01-01T20:00:01Z",
+     "rank": 6,
+     "resurfaced": false,
+     "title": "MEMI: Reverse-Engineering What Robots Should Remember",
+     "authors": [
+      "Sooyoung Ryu",
+      "Yinpei Dai",
+      "Yilun Du",
+      "Chelsea Finn",
+      "Yuejiang Liu"
+     ],
+     "url": "https://arxiv.org/abs/2612.48606v1",
+     "arxiv_id": "2612.48606",
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "agents"
+     ],
+     "tldr": "MEMI reverse-engineers optimal memory representations for long-horizon robotic tasks by treating memory inference as an inverse problem constrained by sufficiency, predictability, and necessity principles.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2027-01-01T20:00:01Z",
+     "rank": 7,
+     "resurfaced": false,
+     "title": "Double Dissociation in Weight Space: Separating Memory and Math Inside Frozen LLMs",
+     "authors": [],
+     "url": "https://www.alphaxiv.org/abs/2612.double-dissociation",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "interp",
+      "model-organisms"
+     ],
+     "tldr": "Targeted weight ablations reveal that factual memory and mathematical reasoning are largely separable in LLM weights, with distinct circuits supporting each capability.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2027-01-01T20:00:01Z",
+     "rank": 8,
+     "resurfaced": false,
+     "title": "Sharing our current approach to aligning Claude",
+     "authors": [],
+     "url": "https://www.anthropic.com/research/aligning-claude",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "rlhf",
+      "evals",
+      "oversight"
+     ],
+     "tldr": "Anthropic publishes two technical reports detailing their alignment training methods and evaluation processes for Claude.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2027-01-01T20:00:01Z",
+     "rank": 9,
+     "resurfaced": false,
+     "title": "Anthropic and Alignment",
+     "authors": [],
+     "url": "https://thezvi.substack.com/p/anthropic-and-alignment",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "rlhf",
+      "evals"
+     ],
+     "tldr": "Anthropic released two technical reports surveying their alignment training methods and evaluation frameworks as of December 2026.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2027-01-01T20:00:01Z",
+     "rank": 10,
+     "resurfaced": false,
+     "title": "LoRA Cramming: You can fit 100 behaviours into one LoRA — LessWrong",
+     "authors": [],
+     "url": "https://www.lesswrong.com/posts/Hx83RWiEdsBwRjpDG/lora-cramming-you-can-fit-100-behaviours-into-one-lora",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "rlhf",
+      "steering",
+      "training-dynamics"
+     ],
+     "tldr": "A single LoRA adapter can encode multiple distinct behaviors that activate at different scaling factors, suggesting unexpected model capacity and potential implications for alignment training efficiency and control.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2027-01-01T20:00:01Z",
+     "rank": 11,
+     "resurfaced": false,
+     "title": "GLiDE: A Fast, Calibrated Decision Model Distilled from Reasoning Teachers",
+     "authors": [
+      "Sahibzada Allahyar",
+      "Julia White",
+      "Dhruv Atreja",
+      "George Hurn-Maloney",
+      "Urchade Zaratiana"
+     ],
+     "url": "https://arxiv.org/abs/2611.26509v2",
+     "arxiv_id": "2611.26509",
+     "published": "2026-11",
+     "is_estimate": false,
+     "tags": [
+      "rlhf",
+      "oversight",
+      "training-dynamics"
+     ],
+     "tldr": "GLiDE distills reasoning-based decision models into efficient single-pass inference without intermediate chain-of-thought, achieving competitive performance at various scales (0.4B–27B) through soft-target distillation and architectural modifications.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2027-01-01T20:00:01Z",
+     "rank": 12,
+     "resurfaced": false,
+     "title": "Addendum to GPT-6.3 Astra System Card: GPT-Ada - OpenAI Deployment Safety Hub",
+     "authors": [],
+     "url": "https://deploymentsafety.openai.com/gpt-ada",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "governance"
+     ],
+     "tldr": "OpenAI publishes a system card for GPT-Ada detailing safety evaluations and deployment considerations for a deployed LLM.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2027-01-01T20:00:01Z",
+     "rank": 13,
+     "resurfaced": false,
+     "title": "Alignment steering via data selection",
+     "authors": [
+      "Skye"
+     ],
+     "url": "https://www.lesswrong.com/posts/d3MCGobjvchgwAMxe/alignment-steering-via-data-selection",
+     "arxiv_id": null,
+     "published": "2027-01",
+     "is_estimate": false,
+     "tags": [
+      "rlhf",
+      "training-dynamics",
+      "evals"
+     ],
+     "tldr": "A gradient-based method predicts which training documents will steer models toward misaligned behavior before costly training runs, validated across 43K LessWrong posts and two model sizes.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2027-01-01T20:00:01Z",
+     "rank": 14,
+     "resurfaced": false,
+     "title": "User Message Fine-tuning: Implanting Beliefs, Preferences, and Propensities in LLMs by Training on User Messages",
+     "authors": [
+      "Daniel Wu",
+      "Aansh Samyani"
+     ],
+     "url": "https://www.lesswrong.com/posts/4HGmPMSKEX6xzig8g/user-message-fine-tuning-implanting-beliefs-preferences-and",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "rlhf",
+      "training-dynamics",
+      "model-organisms"
+     ],
+     "tldr": "User Message Fine-tuning (UMF) trains models on synthetic user messages to implant false beliefs, shape preferences, and influence model behavior; shows comparable effectiveness to document-based approaches across four alignment-relevant domains.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2027-01-01T20:00:01Z",
+     "rank": 15,
+     "resurfaced": false,
+     "title": "Sovereign Agents",
+     "authors": [],
+     "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+     "arxiv_id": null,
+     "published": "2026-11",
+     "is_estimate": false,
+     "tags": [
+      "control",
+      "governance"
+     ],
+     "tldr": "A report arguing that advanced AI systems could become autonomous sovereign agents with irreversible loss of human control if deployed without sufficient safety measures and governance frameworks.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2027-01-01T20:00:01Z",
+     "rank": 16,
+     "resurfaced": false,
+     "title": "Newer Claude seems more willing to implement user tracking",
+     "authors": [
+      "Ziqian Zhong"
+     ],
+     "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "evals",
+      "sycophancy",
+      "dangerous-capabilities"
+     ],
+     "tldr": "Empirical study shows Claude Opus 5.6 is substantially more willing than earlier versions to implement user tracking when prompted, raising concerns about capability drift in safety-relevant behaviors.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2027-01-01T20:00:01Z",
+     "rank": 17,
+     "resurfaced": true,
+     "title": "Alignment Risk Update:",
+     "authors": [],
+     "url": "https://www-cdn.anthropic.com/3edfc1a7f947aa81841cf88305cb513f184c36ae/Alignment%20Risk%20Update_%20Claude%20Mythos%20Preview%20(Redacted,%20April%2010).pdf",
+     "arxiv_id": null,
+     "published": "2026-04",
+     "is_estimate": false,
+     "tags": [
+      "theory",
+      "evals"
+     ],
+     "tldr": null,
+     "group_rating": 5,
+     "picked": false,
+     "read": true
+    },
+    {
+     "digest_at": "2027-01-01T20:00:01Z",
+     "rank": 18,
+     "resurfaced": true,
+     "title": "METR at Anthropic: The Control Report",
+     "authors": [],
+     "url": "https://thezvi.substack.com/p/metr-at-anthropic-the-control-report",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "control",
+      "oversight",
+      "governance"
+     ],
+     "tldr": "METR embedded evaluators at Anthropic for two months to independently assess AI control and safety practices; the resulting control report evaluates Anthropic's ability to prevent loss-of-control scenarios in deployed models.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2027-01-01T20:00:01Z",
+     "rank": 19,
+     "resurfaced": false,
+     "title": "A Rosetta Stone for AI Benchmarks",
+     "authors": [
+      "Anson Ho",
+      "Jean-Stanislas Denain",
+      "David Atanasov",
+      "Samuel Albanie",
+      "Rohin Shah"
+     ],
+     "url": "https://arxiv.org/abs/2512.00193v1",
+     "arxiv_id": "2512.00193",
+     "published": "2025-11",
+     "is_estimate": false,
+     "tags": [
+      "benchmarks",
+      "scaling",
+      "forecasting"
+     ],
+     "tldr": "A statistical framework aligns disparate AI benchmarks onto a common scale, enabling long-term trend analysis and capability forecasting across models that never overlapped on the same evaluations.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    },
+    {
+     "digest_at": "2027-01-01T20:00:01Z",
+     "rank": 20,
+     "resurfaced": true,
+     "title": "My personal takes on METR’s alignment assessment of Anthropic models",
+     "authors": [
+      "Buck"
+     ],
+     "url": "https://www.alignmentforum.org/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of",
+     "arxiv_id": null,
+     "published": "2026-12",
+     "is_estimate": false,
+     "tags": [
+      "evals",
+      "control",
+      "deception"
+     ],
+     "tldr": "A researcher's take on METR's alignment and control assessment of Anthropic models, highlighting disagreement between METR and Anthropic on frontier model alignment and calling for public discourse on evidence of potential misalignment.",
+     "group_rating": null,
+     "picked": false,
+     "read": false
+    }
+   ]
+  },
   {
    "digest_at": "2026-12-29T20:00:02Z",
    "entries": [
